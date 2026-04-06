@@ -1,0 +1,1334 @@
+{
+  "10.8_106.7": {
+    "city": "Ho Chi Minh City",
+    "country": "Vietnam"
+  },
+  "31.1_121.8": {
+    "city": "Shanghai",
+    "country": "China"
+  },
+  "31.2_121.5": {
+    "city": "Shanghai",
+    "country": "China"
+  },
+  "31.1_121.7": {
+    "city": "Shanghai",
+    "country": "China"
+  },
+  "40.6_-73.8": {
+    "city": "New York City",
+    "country": "United States"
+  },
+  "40.1_116.6": {
+    "city": "Beijing",
+    "country": "China"
+  },
+  "39.9_116.4": {
+    "city": "Beijing",
+    "country": "China"
+  },
+  "40.4_116.0": {
+    "city": "Beijing",
+    "country": "China"
+  },
+  "40.0_116.3": {
+    "city": "Beijing",
+    "country": "China"
+  },
+  "50.0_8.6": {
+    "city": "Morfelden-Walldorf",
+    "country": "Germany"
+  },
+  "40.0_116.5": {
+    "city": "Beijing",
+    "country": "China"
+  },
+  "39.9_116.5": {
+    "city": "Beijing",
+    "country": "China"
+  },
+  "40.4_116.6": {
+    "city": "Beijing",
+    "country": "China"
+  },
+  "23.4_113.3": {
+    "city": "Guangzhou",
+    "country": "China"
+  },
+  "23.1_113.2": {
+    "city": "Foshan",
+    "country": "China"
+  },
+  "23.1_113.3": {
+    "city": "Guangzhou",
+    "country": "China"
+  },
+  "23_113.3": {
+    "city": "Guangzhou",
+    "country": "China"
+  },
+  "22.6_113.8": {
+    "city": "Shenzhen",
+    "country": "China"
+  },
+  "22.5_114.1": {
+    "city": "Hong Kong",
+    "country": "Hong Kong"
+  },
+  "22.5_113.9": {
+    "city": "Shenzhen",
+    "country": "China"
+  },
+  "22.5_114.0": {
+    "city": "Hong Kong",
+    "country": "Hong Kong"
+  },
+  "22.3_114.2": {
+    "city": "Hong Kong",
+    "country": "Hong Kong"
+  },
+  "34.4_108.8": {
+    "city": "Xianyang",
+    "country": "China"
+  },
+  "34.3_108.9": {
+    "city": "Xi’an",
+    "country": "China"
+  },
+  "34.3_109.0": {
+    "city": "Xi’an",
+    "country": "China"
+  },
+  "34.4_109.3": {
+    "city": "Xi’an",
+    "country": "China"
+  },
+  "34.2_109.0": {
+    "city": "Xi’an",
+    "country": "China"
+  },
+  "34.2_108.9": {
+    "city": "Xi’an",
+    "country": "China"
+  },
+  "34.5_108.7": {
+    "city": "Xianyang",
+    "country": "China"
+  },
+  "30.2_120.4": {
+    "city": "Hangzhou",
+    "country": "China"
+  },
+  "30.2_120.1": {
+    "city": "Hangzhou",
+    "country": "China"
+  },
+  "30.3_120.0": {
+    "city": "Hangzhou",
+    "country": "China"
+  },
+  "30.2_120.2": {
+    "city": "Hangzhou",
+    "country": "China"
+  },
+  "30.3_120.1": {
+    "city": "Hangzhou",
+    "country": "China"
+  },
+  "30.3_120.2": {
+    "city": "Hangzhou",
+    "country": "China"
+  },
+  "31.3_120.6": {
+    "city": "Suzhou",
+    "country": "China"
+  },
+  "34.7_112.4": {
+    "city": "Luoyang",
+    "country": "China"
+  },
+  "34.7_112.5": {
+    "city": "Luoyang",
+    "country": "China"
+  },
+  "34.6_112.5": {
+    "city": "Luoyang",
+    "country": "China"
+  },
+  "34.7_112.6": {
+    "city": "Luoyang",
+    "country": "China"
+  },
+  "30.6_104": {
+    "city": "Chengdu",
+    "country": "China"
+  },
+  "30.7_104.0": {
+    "city": "Chengdu",
+    "country": "China"
+  },
+  "30.7_104.1": {
+    "city": "Chengdu",
+    "country": "China"
+  },
+  "30.8_104.1": {
+    "city": "Chengdu",
+    "country": "China"
+  },
+  "31_103.6": {
+    "city": "Chengdu",
+    "country": "China"
+  },
+  "29.1_110.4": {
+    "city": "Zhangjiajie",
+    "country": "China"
+  },
+  "29.1_110.5": {
+    "city": "Zhangjiajie",
+    "country": "China"
+  },
+  "29.1_110.3": {
+    "city": "Zhangjiajie",
+    "country": "China"
+  },
+  "25.2_110.0": {
+    "city": "Guilin",
+    "country": "China"
+  },
+  "25.3_110.3": {
+    "city": "Guilin",
+    "country": "China"
+  },
+  "24.8_110.5": {
+    "city": "Guilin",
+    "country": "China"
+  },
+  "25.1_102.9": {
+    "city": "Kunming",
+    "country": "China"
+  },
+  "24.9_102.7": {
+    "city": "Kunming",
+    "country": "China"
+  },
+  "25.0_102.7": {
+    "city": "Kunming",
+    "country": "China"
+  },
+  "24.8_103.3": {
+    "city": "Kunming",
+    "country": "China"
+  },
+  "25.1_102.8": {
+    "city": "Kunming",
+    "country": "China"
+  },
+  "25.1_102.7": {
+    "city": "Kunming",
+    "country": "China"
+  },
+  "18.3_109.4": {
+    "city": "Sanya",
+    "country": "China"
+  },
+  "18.2_109.6": {
+    "city": "Sanya",
+    "country": "China"
+  },
+  "18.2_109.5": {
+    "city": "Sanya",
+    "country": "China"
+  },
+  "45.6_126.2": {
+    "city": "Harbin",
+    "country": "China"
+  },
+  "45.8_126.6": {
+    "city": "Harbin",
+    "country": "China"
+  },
+  "31.1_121.0": {
+    "city": "Shanghai",
+    "country": "China"
+  },
+  "25.2_110.3": {
+    "city": "Guilin",
+    "country": "China"
+  },
+  "25.1_110.5": {
+    "city": "Guilin",
+    "country": "China"
+  },
+  "30.6_103.9": {
+    "city": "Chengdu",
+    "country": "China"
+  },
+  "30.6_104.0": {
+    "city": "Chengdu",
+    "country": "China"
+  },
+  "29.5_103.8": {
+    "city": "Leshan",
+    "country": "China"
+  },
+  "34.5_109.2": {
+    "city": "Xi’an",
+    "country": "China"
+  },
+  "34.4_108.9": {
+    "city": "Xianyang",
+    "country": "China"
+  },
+  "27.9_109.6": {
+    "city": "Xiangxi Tujiazu Miaozu Zizhizhou",
+    "country": "China"
+  },
+  "49.0_2.5": {
+    "city": "Roissy-en-France",
+    "country": "France"
+  },
+  "48.9_2.3": {
+    "city": "Clichy",
+    "country": "France"
+  },
+  "48.9_2.4": {
+    "city": "Pantin",
+    "country": "France"
+  },
+  "48.8_2.3": {
+    "city": "Bagneux",
+    "country": "France"
+  },
+  "48.9_2.8": {
+    "city": "Coupvray",
+    "country": "France"
+  },
+  "48.8_2.1": {
+    "city": "Versailles",
+    "country": "France"
+  },
+  "21.2_105.8": {
+    "city": "Noi Bai",
+    "country": "Vietnam"
+  },
+  "52.4_13.5": {
+    "city": "Berlin",
+    "country": "Germany"
+  },
+  "-33.9_151.2": {
+    "city": "Sydney",
+    "country": "Australia"
+  },
+  "1.4_104.0": {
+    "city": "Singapore",
+    "country": "Singapore"
+  },
+  "25.3_55.4": {
+    "city": "Sharjah",
+    "country": "United Arab Emirates (the)"
+  },
+  "48.8_2.4": {
+    "city": "Vitry-sur-Seine",
+    "country": "France"
+  },
+  "13.7_100.8": {
+    "city": "Bang Sao Thong",
+    "country": "Thailand"
+  },
+  "43.7_7.2": {
+    "city": "Nice",
+    "country": "France"
+  },
+  "43.7_7.3": {
+    "city": "Nice",
+    "country": "France"
+  },
+  "43.7_7.4": {
+    "city": "Ligurian Sea Cetacean Sanctuary",
+    "country": "France"
+  },
+  "35.6_139.8": {
+    "city": "Tokyo",
+    "country": "Japan"
+  },
+  "43.4_5.2": {
+    "city": "Marignane",
+    "country": "France"
+  },
+  "43.3_5.4": {
+    "city": "Marseille",
+    "country": "France"
+  },
+  "43.2_5.5": {
+    "city": "Marseille",
+    "country": "France"
+  },
+  "40.5_-3.6": {
+    "city": "Madrid",
+    "country": "Spain"
+  },
+  "43.2_5.4": {
+    "city": "Marseille",
+    "country": "France"
+  },
+  "43.2_5.3": {
+    "city": "Marseille",
+    "country": "France"
+  },
+  "43.3_5.3": {
+    "city": "Marseille",
+    "country": "France"
+  },
+  "43.6_7.0": {
+    "city": "Mougins",
+    "country": "France"
+  },
+  "43.5_7.0": {
+    "city": "France (eaux interieures en mer Mediterranee)",
+    "country": "France"
+  },
+  "43.6_7.1": {
+    "city": "Antibes",
+    "country": "France"
+  },
+  "46.2_-1.2": {
+    "city": "L'Houmeau",
+    "country": "France"
+  },
+  "46.1_-1.2": {
+    "city": "Pertuis d'Antioche",
+    "country": "France"
+  },
+  "46.2_-1.4": {
+    "city": "Le Bois-Plage-en-Re",
+    "country": "France"
+  },
+  "46.2_-1.1": {
+    "city": "Saint-Xandre",
+    "country": "France"
+  },
+  "45.7_5.1": {
+    "city": "Colombier",
+    "country": "France"
+  },
+  "45.8_4.8": {
+    "city": "Saint-Didier-au-Mont-d'Or",
+    "country": "France"
+  },
+  "45.8_4.9": {
+    "city": "Vaulx-en-Velin",
+    "country": "France"
+  },
+  "45.7_4.8": {
+    "city": "Saint-Genis-Laval",
+    "country": "France"
+  },
+  "44.8_-0.7": {
+    "city": "Pessac",
+    "country": "France"
+  },
+  "44.9_-0.6": {
+    "city": "Bruges",
+    "country": "France"
+  },
+  "44.8_-0.6": {
+    "city": "Talence",
+    "country": "France"
+  },
+  "44.9_-0.2": {
+    "city": "Saint-Emilion",
+    "country": "France"
+  },
+  "45.0_-0.6": {
+    "city": "Macau",
+    "country": "France"
+  },
+  "48.5_7.6": {
+    "city": "Blaesheim",
+    "country": "France"
+  },
+  "48.6_7.7": {
+    "city": "Strasbourg",
+    "country": "France"
+  },
+  "48.6_7.8": {
+    "city": "Strasbourg",
+    "country": "France"
+  },
+  "48.5_7.5": {
+    "city": "Rosheim",
+    "country": "France"
+  },
+  "48.2_7.3": {
+    "city": "Ribeauville",
+    "country": "France"
+  },
+  "47.3_5.1": {
+    "city": "Chevigny-Saint-Sauveur",
+    "country": "France"
+  },
+  "47.3_5.0": {
+    "city": "Dijon",
+    "country": "France"
+  },
+  "47.0_4.8": {
+    "city": "Pommard",
+    "country": "France"
+  },
+  "47.5_5.0": {
+    "city": "Villecomte",
+    "country": "France"
+  },
+  "43.6_1.4": {
+    "city": "Toulouse",
+    "country": "France"
+  },
+  "43.6_1.5": {
+    "city": "Balma",
+    "country": "France"
+  },
+  "50.6_3.1": {
+    "city": "Ronchin",
+    "country": "France"
+  },
+  "50.7_3.2": {
+    "city": "Wattrelos",
+    "country": "France"
+  },
+  "51.5_-0.1": {
+    "city": "London",
+    "country": "United Kingdom of Great Britain and Northern Ireland (the)"
+  },
+  "50.6_3.0": {
+    "city": "Haubourdin",
+    "country": "France"
+  },
+  "47.2_-1.6": {
+    "city": "Nantes",
+    "country": "France"
+  },
+  "47.2_-1.5": {
+    "city": "Saint-Sebastien-sur-Loire",
+    "country": "France"
+  },
+  "51.9_0.2": {
+    "city": "Stansted Mountfitchet",
+    "country": "United Kingdom of Great Britain and Northern Ireland (the)"
+  },
+  "44.0_4.8": {
+    "city": "Pujaut",
+    "country": "France"
+  },
+  "43.9_4.8": {
+    "city": "Rognonas",
+    "country": "France"
+  },
+  "44.1_4.8": {
+    "city": "Orange",
+    "country": "France"
+  },
+  "51.5_-0.5": {
+    "city": "Iver",
+    "country": "United Kingdom of Great Britain and Northern Ireland (the)"
+  },
+  "44.0_4.9": {
+    "city": "Sorgues",
+    "country": "France"
+  },
+  "43.9_4.5": {
+    "city": "Ledenon",
+    "country": "France"
+  },
+  "46.2_6.1": {
+    "city": "Vernier",
+    "country": "Switzerland"
+  },
+  "45.9_6.1": {
+    "city": "Annecy",
+    "country": "France"
+  },
+  "45.9_6.2": {
+    "city": "Alex",
+    "country": "France"
+  },
+  "49.3_4.0": {
+    "city": "Reims",
+    "country": "France"
+  },
+  "49.1_4.0": {
+    "city": "Saint-Imoges",
+    "country": "France"
+  },
+  "49.2_4.0": {
+    "city": "Villers-aux-Noeuds",
+    "country": "France"
+  },
+  "43.5_-1.5": {
+    "city": "Anglet",
+    "country": "France"
+  },
+  "43.5_-1.6": {
+    "city": "Bay of Biscay",
+    "country": "France"
+  },
+  "45.2_5.7": {
+    "city": "Grenoble",
+    "country": "France"
+  },
+  "45.4_5.8": {
+    "city": "Saint-Christophe-sur-Guiers",
+    "country": "France"
+  },
+  "43.6_3.9": {
+    "city": "Montpellier",
+    "country": "France"
+  },
+  "43.5_3.9": {
+    "city": "Gulf of Lion",
+    "country": "France"
+  },
+  "43.2_2.4": {
+    "city": "Carcassonne",
+    "country": "France"
+  },
+  "43.4_2.1": {
+    "city": "Soreze",
+    "country": "France"
+  },
+  "47.1_5.0": {
+    "city": "Gerland",
+    "country": "France"
+  },
+  "49.4_1.1": {
+    "city": "Saint-Etienne-du-Rouvray",
+    "country": "France"
+  },
+  "37.5_126.5": {
+    "city": "Incheon",
+    "country": "Korea (the Republic of)"
+  },
+  "19.1_72.9": {
+    "city": "Mumbai",
+    "country": "India"
+  },
+  "43.7_-79.6": {
+    "city": "Toronto",
+    "country": "Canada"
+  },
+  "52.3_4.8": {
+    "city": "Aalsmeer",
+    "country": "Netherlands (Kingdom of the)"
+  },
+  "22.3_113.9": {
+    "city": "Hong Kong",
+    "country": "Hong Kong"
+  },
+  "48.6_-1.5": {
+    "city": "Beauvoir",
+    "country": "France"
+  },
+  "48.9_2.2": {
+    "city": "Nanterre",
+    "country": "France"
+  },
+  "41.3_2.1": {
+    "city": "El Prat de Llobregat",
+    "country": "Spain"
+  },
+  "41.4_2.2": {
+    "city": "Barcelona",
+    "country": "Spain"
+  },
+  "40.4_-3.7": {
+    "city": "Madrid",
+    "country": "Spain"
+  },
+  "37.4_-5.9": {
+    "city": "Sevilla",
+    "country": "Spain"
+  },
+  "37.4_-6.0": {
+    "city": "Sevilla",
+    "country": "Spain"
+  },
+  "37.4_-6": {
+    "city": "Sevilla",
+    "country": "Spain"
+  },
+  "37.2_-3.8": {
+    "city": "Chauchina",
+    "country": "Spain"
+  },
+  "37.2_-3.6": {
+    "city": "Granada",
+    "country": "Spain"
+  },
+  "36.7_-4.5": {
+    "city": "Malaga",
+    "country": "Spain"
+  },
+  "36.7_-4.4": {
+    "city": "Alboran Sea",
+    "country": "Spain"
+  },
+  "36.5_-4.9": {
+    "city": "Alboran Sea",
+    "country": "Spain"
+  },
+  "39.6_2.7": {
+    "city": "Marratxi",
+    "country": "Spain"
+  },
+  "39.6_2.6": {
+    "city": "Palma",
+    "country": "Spain"
+  },
+  "39.4_3": {
+    "city": "Campos",
+    "country": "Spain"
+  },
+  "39.7_2.6": {
+    "city": "Valldemossa",
+    "country": "Spain"
+  },
+  "39.8_2.7": {
+    "city": "Soller",
+    "country": "Spain"
+  },
+  "38.9_1.4": {
+    "city": "Sant Josep de sa Talaia",
+    "country": "Spain"
+  },
+  "38.9_1.2": {
+    "city": "Balearic Islands",
+    "country": "Spain"
+  },
+  "39.5_-0.5": {
+    "city": "Manises",
+    "country": "Spain"
+  },
+  "39.5_-0.4": {
+    "city": "Valencia",
+    "country": "Spain"
+  },
+  "39.3_-0.3": {
+    "city": "Valencia",
+    "country": "Spain"
+  },
+  "39.5_-0.3": {
+    "city": "Balearic Sea",
+    "country": "Spain"
+  },
+  "37.9_-4.8": {
+    "city": "Cordoba",
+    "country": "Spain"
+  },
+  "42.9_-8.4": {
+    "city": "O Pino",
+    "country": "Spain"
+  },
+  "42.9_-8.5": {
+    "city": "Santiago de Compostela",
+    "country": "Spain"
+  },
+  "39.0_1.4": {
+    "city": "Santa Eularia des Riu",
+    "country": "Spain"
+  },
+  "38.7_1.4": {
+    "city": "Formentera",
+    "country": "Spain"
+  },
+  "43.3_-2.0": {
+    "city": "Donostia / San Sebastian",
+    "country": "Spain"
+  },
+  "43.3_-2": {
+    "city": "Donostia / San Sebastian",
+    "country": "Spain"
+  },
+  "43.4_-1.8": {
+    "city": "Cantabrian Sea",
+    "country": "Spain"
+  },
+  "43.3_-2.9": {
+    "city": "Loiu",
+    "country": "Spain"
+  },
+  "43.2_-2.9": {
+    "city": "Arrigorriaga",
+    "country": "Spain"
+  },
+  "42.8_-1.6": {
+    "city": "Egues",
+    "country": "Spain"
+  },
+  "28.0_-16.6": {
+    "city": "Canary Islands",
+    "country": "Spain"
+  },
+  "28.4_-16.5": {
+    "city": "La Orotava",
+    "country": "Spain"
+  },
+  "28.3_-16.6": {
+    "city": "La Orotava",
+    "country": "Spain"
+  },
+  "28.4_-16.6": {
+    "city": "Los Realejos",
+    "country": "Spain"
+  },
+  "28.1_-16.7": {
+    "city": "Adeje",
+    "country": "Spain"
+  },
+  "27.9_-15.4": {
+    "city": "Aguimes",
+    "country": "Spain"
+  },
+  "27.7_-15.6": {
+    "city": "Canary Islands",
+    "country": "Spain"
+  },
+  "28.0_-15.6": {
+    "city": "Tejeda",
+    "country": "Spain"
+  },
+  "28.1_-15.4": {
+    "city": "Canary Islands",
+    "country": "Spain"
+  },
+  "38.3_-0.6": {
+    "city": "Elche",
+    "country": "Spain"
+  },
+  "38.3_-0.5": {
+    "city": "Spain",
+    "country": "Spain"
+  },
+  "38.4_-0.5": {
+    "city": "San Vicent del Raspeig",
+    "country": "Spain"
+  },
+  "38.5_-0.2": {
+    "city": "Spain",
+    "country": "Spain"
+  },
+  "38.6_-0.1": {
+    "city": "l'Alfas del Pi",
+    "country": "Spain"
+  },
+  "36.7_-6.1": {
+    "city": "",
+    "country": ""
+  },
+  "36.5_-6.3": {
+    "city": "Gulf of Cadiz",
+    "country": "Spain"
+  },
+  "36.5_-5.0": {
+    "city": "Marbella",
+    "country": "Spain"
+  },
+  "39.9_-4.0": {
+    "city": "Toledo",
+    "country": "Spain"
+  },
+  "41.0_-5.7": {
+    "city": "Villamayor",
+    "country": "Spain"
+  },
+  "36.7_-5.2": {
+    "city": "Ronda",
+    "country": "Spain"
+  },
+  "36.9_-5.2": {
+    "city": "Setenil de las Bodegas",
+    "country": "Spain"
+  },
+  "36.8_-5.4": {
+    "city": "Grazalema",
+    "country": "Spain"
+  },
+  "40.9_-4.1": {
+    "city": "Segovia",
+    "country": "Spain"
+  },
+  "40.9_-4.0": {
+    "city": "San Ildefonso",
+    "country": "Spain"
+  },
+  "40.7_-4.7": {
+    "city": "Avila",
+    "country": "Spain"
+  },
+  "40.9_-5.7": {
+    "city": "Aldeatejada",
+    "country": "Spain"
+  },
+  "41.7_-0.9": {
+    "city": "Zaragoza",
+    "country": "Spain"
+  },
+  "37.8_-4.8": {
+    "city": "Cordoba",
+    "country": "Spain"
+  },
+  "43.4_-3.8": {
+    "city": "Rubayo",
+    "country": "Spain"
+  },
+  "43.2_-4.6": {
+    "city": "Cillorigo de Liebana",
+    "country": "Spain"
+  },
+  "43.3_-5.0": {
+    "city": "Onis",
+    "country": "Spain"
+  },
+  "43.1_-4.8": {
+    "city": "Camaleno",
+    "country": "Spain"
+  },
+  "43.4_-5.1": {
+    "city": "Cangas de Onis",
+    "country": "Spain"
+  },
+  "42.5_-2.4": {
+    "city": "Viana",
+    "country": "Spain"
+  },
+  "42.6_-2.8": {
+    "city": "Bastida / Labastida",
+    "country": "Spain"
+  },
+  "42.6_-2.6": {
+    "city": "Laguardia",
+    "country": "Spain"
+  },
+  "39.0_1.2": {
+    "city": "Balearic Islands",
+    "country": "Spain"
+  },
+  "40.7_-74.0": {
+    "city": "New York City",
+    "country": "United States"
+  },
+  "40.8_-74.0": {
+    "city": "North Bergen",
+    "country": "United States"
+  },
+  "40.7_-74.2": {
+    "city": "Newark",
+    "country": "United States"
+  },
+  "40.8_-74": {
+    "city": "North Bergen",
+    "country": "United States"
+  },
+  "25.8_-80.3": {
+    "city": "Miami",
+    "country": "United States"
+  },
+  "25.8_-80.2": {
+    "city": "Miami",
+    "country": "United States"
+  },
+  "25.8_-80.1": {
+    "city": "Miami Beach",
+    "country": "United States"
+  },
+  "25.7_-80.2": {
+    "city": "Kendall",
+    "country": "United States"
+  },
+  "26.0_-80.2": {
+    "city": "Miami",
+    "country": "United States"
+  },
+  "26.2_-80.3": {
+    "city": "Miami",
+    "country": "United States"
+  },
+  "37.6_-122.4": {
+    "city": "San Francisco",
+    "country": "United States"
+  },
+  "34.1_-118.3": {
+    "city": "Los Angeles",
+    "country": "United States"
+  },
+  "34.0_-118.5": {
+    "city": "Los Angeles",
+    "country": "United States"
+  },
+  "34.1_-118.4": {
+    "city": "Los Angeles",
+    "country": "United States"
+  },
+  "33.9_-118.4": {
+    "city": "Los Angeles",
+    "country": "United States"
+  },
+  "34.1_-118.5": {
+    "city": "Los Angeles",
+    "country": "United States"
+  },
+  "34.1_-118.2": {
+    "city": "Los Angeles",
+    "country": "United States"
+  },
+  "33.8_-117.9": {
+    "city": "Anaheim-Santa Ana-Garden Grove",
+    "country": "United States"
+  },
+  "34.0_-118.8": {
+    "city": "Los Angeles",
+    "country": "United States"
+  },
+  "34.0_-118.7": {
+    "city": "Los Angeles",
+    "country": "United States"
+  },
+  "40.8_-74.1": {
+    "city": "Lyndhurst",
+    "country": "United States"
+  },
+  "40.8_-73.9": {
+    "city": "New York City",
+    "country": "United States"
+  },
+  "34.0_-118.3": {
+    "city": "Los Angeles",
+    "country": "United States"
+  },
+  "34.0_-118.4": {
+    "city": "Los Angeles",
+    "country": "United States"
+  },
+  "28.4_-81.3": {
+    "city": "Orlando",
+    "country": "United States"
+  },
+  "28.5_-81.5": {
+    "city": "Orlando",
+    "country": "United States"
+  },
+  "28.4_-81.5": {
+    "city": "Orlando",
+    "country": "United States"
+  },
+  "36.1_-115.2": {
+    "city": "Las Vegas",
+    "country": "United States"
+  },
+  "37.8_-122.4": {
+    "city": "San Francisco",
+    "country": "United States"
+  },
+  "37.4_-122.1": {
+    "city": "San Jose",
+    "country": "United States"
+  },
+  "37.4_-122.0": {
+    "city": "San Jose",
+    "country": "United States"
+  },
+  "37.8_-122.5": {
+    "city": "San Francisco",
+    "country": "United States"
+  },
+  "37.3_-122.0": {
+    "city": "San Jose",
+    "country": "United States"
+  },
+  "39.0_-77.5": {
+    "city": "Washington",
+    "country": "United States"
+  },
+  "38.9_-77.0": {
+    "city": "Washington",
+    "country": "United States"
+  },
+  "38.9_-77.1": {
+    "city": "Washington",
+    "country": "United States"
+  },
+  "38.7_-78.2": {
+    "city": "Hampton District",
+    "country": "United States"
+  },
+  "39.9_-75.2": {
+    "city": "Philadelphia",
+    "country": "United States"
+  },
+  "39.9_-75.1": {
+    "city": "Philadelphia",
+    "country": "United States"
+  },
+  "40.0_-75.2": {
+    "city": "Philadelphia",
+    "country": "United States"
+  },
+  "40.0_-75.1": {
+    "city": "Philadelphia",
+    "country": "United States"
+  },
+  "42.4_-71.0": {
+    "city": "Boston",
+    "country": "United States"
+  },
+  "42.4_-71.1": {
+    "city": "Boston",
+    "country": "United States"
+  },
+  "42.3_-71.1": {
+    "city": "Boston",
+    "country": "United States"
+  },
+  "42.0_-87.9": {
+    "city": "Chicago",
+    "country": "United States"
+  },
+  "41.9_-87.6": {
+    "city": "Chicago",
+    "country": "United States"
+  },
+  "41.9_-87.7": {
+    "city": "Chicago",
+    "country": "United States"
+  },
+  "30.0_-95.3": {
+    "city": "Houston",
+    "country": "United States"
+  },
+  "29.7_-95.4": {
+    "city": "Houston",
+    "country": "United States"
+  },
+  "29.8_-95.4": {
+    "city": "Houston",
+    "country": "United States"
+  },
+  "29.6_-95.1": {
+    "city": "Houston",
+    "country": "United States"
+  },
+  "29.7_-95.5": {
+    "city": "Houston",
+    "country": "United States"
+  },
+  "33.6_-84.4": {
+    "city": "Atlanta",
+    "country": "United States"
+  },
+  "33.8_-84.4": {
+    "city": "Atlanta",
+    "country": "United States"
+  },
+  "47.5_-122.3": {
+    "city": "Seattle",
+    "country": "United States"
+  },
+  "47.6_-122.3": {
+    "city": "Seattle",
+    "country": "United States"
+  },
+  "47.6_-122.4": {
+    "city": "Seattle",
+    "country": "United States"
+  },
+  "47.8_-122.1": {
+    "city": "Maltby",
+    "country": "United States"
+  },
+  "30.0_-90.3": {
+    "city": "Saint Charles Parish",
+    "country": "United States"
+  },
+  "30.0_-90.1": {
+    "city": "New Orleans",
+    "country": "United States"
+  },
+  "29.9_-90.1": {
+    "city": "Jefferson Parish",
+    "country": "United States"
+  },
+  "36.1_-86.7": {
+    "city": "Nashville",
+    "country": "United States"
+  },
+  "36.2_-86.8": {
+    "city": "Nashville",
+    "country": "United States"
+  },
+  "36.2_-86.7": {
+    "city": "Nashville",
+    "country": "United States"
+  },
+  "36.2_-115.1": {
+    "city": "Las Vegas",
+    "country": "United States"
+  },
+  "39.9_-104.7": {
+    "city": "Denver",
+    "country": "United States"
+  },
+  "39.8_-105.0": {
+    "city": "West Adams",
+    "country": "United States"
+  },
+  "39.7_-105.2": {
+    "city": "Northeast Jefferson",
+    "country": "United States"
+  },
+  "30.2_-97.7": {
+    "city": "Austin",
+    "country": "United States"
+  },
+  "30.3_-97.7": {
+    "city": "Austin",
+    "country": "United States"
+  },
+  "30.2_-97.8": {
+    "city": "Austin",
+    "country": "United States"
+  },
+  "30.3_-97.8": {
+    "city": "Austin",
+    "country": "United States"
+  },
+  "45.6_-122.6": {
+    "city": "Portland",
+    "country": "United States"
+  },
+  "45.5_-122.7": {
+    "city": "Portland",
+    "country": "United States"
+  },
+  "42.2_-83.4": {
+    "city": "Detroit",
+    "country": "United States"
+  },
+  "42.3_-83.0": {
+    "city": "Windsor",
+    "country": "Canada"
+  },
+  "42.4_-83.1": {
+    "city": "Detroit",
+    "country": "United States"
+  },
+  "44.9_-93.2": {
+    "city": "Unorganized Territory of Fort Snelling",
+    "country": "United States"
+  },
+  "45.0_-93.3": {
+    "city": "Minneapolis",
+    "country": "United States"
+  },
+  "44.9_-93.3": {
+    "city": "Minneapolis",
+    "country": "United States"
+  },
+  "39.3_-94.7": {
+    "city": "Kansas City",
+    "country": "United States"
+  },
+  "39.0_-94.6": {
+    "city": "Kansas City",
+    "country": "United States"
+  },
+  "39.1_-94.6": {
+    "city": "Kansas City",
+    "country": "United States"
+  },
+  "39.0_-94.5": {
+    "city": "Kansas City",
+    "country": "United States"
+  },
+  "40.8_-112.0": {
+    "city": "Salt Lake City",
+    "country": "United States"
+  },
+  "40.8_-111.9": {
+    "city": "Salt Lake City",
+    "country": "United States"
+  },
+  "41.1_-112.2": {
+    "city": "North Davis",
+    "country": "United States"
+  },
+  "40.6_-111.9": {
+    "city": "Salt Lake City",
+    "country": "United States"
+  },
+  "42.9_-87.9": {
+    "city": "Oak Creek",
+    "country": "United States"
+  },
+  "43.1_-87.9": {
+    "city": "Whitefish Bay",
+    "country": "United States"
+  },
+  "43.0_-87.9": {
+    "city": "Milwaukee",
+    "country": "United States"
+  },
+  "43.0_-88.0": {
+    "city": "Milwaukee",
+    "country": "United States"
+  },
+  "40.7_-111.6": {
+    "city": "Emigration",
+    "country": "United States"
+  },
+  "40.8_-111.8": {
+    "city": "Salt Lake City",
+    "country": "United States"
+  },
+  "41.4_-81.9": {
+    "city": "Olmsted Falls",
+    "country": "United States"
+  },
+  "41.5_-81.7": {
+    "city": "Cleveland",
+    "country": "United States"
+  },
+  "39.0_-84.7": {
+    "city": "Burlington",
+    "country": "United States"
+  },
+  "39.1_-84.5": {
+    "city": "Cincinnati",
+    "country": "United States"
+  },
+  "39.7_-86.3": {
+    "city": "Indianapolis",
+    "country": "United States"
+  },
+  "39.8_-86.2": {
+    "city": "Indianapolis",
+    "country": "United States"
+  },
+  "35.9_-78.8": {
+    "city": "Raleigh",
+    "country": "United States"
+  },
+  "35.8_-78.6": {
+    "city": "Raleigh",
+    "country": "United States"
+  },
+  "35.2_-80.9": {
+    "city": "Charlotte",
+    "country": "United States"
+  },
+  "35.2_-80.8": {
+    "city": "Charlotte",
+    "country": "United States"
+  },
+  "35.1_-80.9": {
+    "city": "Pineville",
+    "country": "United States"
+  }
+}

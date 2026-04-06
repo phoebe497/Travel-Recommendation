@@ -318,8 +318,11 @@ def extract_places_from_tours(all_tours: List[Dict]) -> Dict[str, Dict]:
                     estimated_price = place_data.get("estimated_price", 0)
                     activity_desc = place_data.get("activity_description", "")
 
+                    types = infer_place_types(name, block_type, activity_desc)
+                    if "transit_station" in types:
+                        continue  # Skip transport hubs permanently
+
                     if place_id not in places:
-                        types = infer_place_types(name, block_type, activity_desc)
                         price_level = infer_price_level(estimated_price, block_type)
 
                         # Calculate a base rating from tour's rating_score_value

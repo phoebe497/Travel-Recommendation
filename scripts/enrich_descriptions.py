@@ -30,7 +30,7 @@ from typing import List, Dict, Optional
 
 from dotenv import load_dotenv
 
-load_dotenv()
+load_dotenv(override=True)
 
 logging.basicConfig(
     level=logging.INFO,
@@ -140,15 +140,14 @@ class GroqEnricher:
             sys.exit(1)
 
     def rotate_key(self) -> bool:
-        next_index = self.current_key_index + 1
-        if next_index >= len(self.api_keys):
+        if len(self.api_keys) <= 1:
             return False
-        self.current_key_index = next_index
+        self.current_key_index = (self.current_key_index + 1) % len(self.api_keys)
         self.client = self._Groq(api_key=self.api_keys[self.current_key_index])
         logger.info(f"Rotated to API key index {self.current_key_index}")
         return True
 
-    def generate(self, prompt: str, retries: int = 4) -> Optional[str]:
+    def generate(self, prompt: str, retries: int = 15) -> Optional[str]:
         for attempt in range(retries):
             try:
                 response = self.client.chat.completions.create(
@@ -284,7 +283,7 @@ def run_enrichment(args):
     # Load checkpoint (skip already processed places from interrupted runs)
     processed_ids = load_checkpoint(checkpoint_file) if not args.force else []
     processed_set = set(processed_ids)
-    pending = [p for p in places if str(p["_id"]) not in processed_set]
+    pending = [p for p in places if p.get("id", str(p["_id"])) not in processed_set]
     logger.info(f"Pending (after checkpoint): {len(pending)} places")
 
     # Load existing backup output (to preserve already-enriched entries)
@@ -334,7 +333,7 @@ def run_enrichment(args):
                 "city": city,
                 "description": description,
             }
-            processed_ids.append(place_id_str)
+            processed_ids.append(place_id)
             success_count += 1
             logger.info(f"[{i}/{len(pending)}] OK: {name} | {city}")
         else:

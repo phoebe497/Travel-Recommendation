@@ -335,7 +335,7 @@
       "transport_cost": 1476
     },
     "logic_feedback": "Romantic Shanghai tour with The Bund sunset, Disneyland full day and Pudong skyline. Perfect for couples from Vietnam.",
-    "created_at": "2026-04-01T17:37:48.115973"
+    "created_at": "2026-04-02T19:26:35.520592"
   },
   {
     "tour_id": "beijing-citybreak-003-2026",
@@ -697,7 +697,7 @@
       "transport_cost": 990
     },
     "logic_feedback": "Great Wall & food trail tour with Badaling, hotpot and street snacks. Perfect for groups from US.",
-    "created_at": "2026-04-01T17:37:48.116057"
+    "created_at": "2026-04-02T19:26:35.520944"
   },
   {
     "tour_id": "beijing-citybreak-002-2026",
@@ -1080,7 +1080,7 @@
       "transport_cost": 512
     },
     "logic_feedback": "Art & modern culture tour with 798 Art Zone, Hutong and Summer Palace. Short flight from Germany.",
-    "created_at": "2026-04-01T17:37:48.116134"
+    "created_at": "2026-04-02T19:26:35.521130"
   },
   {
     "tour_id": "beijing-heritage-012",
@@ -1607,7 +1607,7 @@
       "transport_cost": 320
     },
     "logic_feedback": "Classic Beijing heritage tour covering UNESCO sites with balanced pacing, private transfers for comfort from Mumbai.",
-    "created_at": "2026-04-01T17:37:48.116260"
+    "created_at": "2026-04-02T19:26:35.521323"
   },
   {
     "tour_id": "beijing-798-modern-013",
@@ -1988,7 +1988,7 @@
       "transport_cost": 81
     },
     "logic_feedback": "Focused modern art tour centered on 798 district with contemporary galleries and creative dining, ideal for art enthusiasts.",
-    "created_at": "2026-04-01T17:37:48.116345"
+    "created_at": "2026-04-02T19:26:35.521494"
   },
   {
     "tour_id": "guangzhou-dimsum-classic-014",
@@ -2492,7 +2492,7 @@
       "transport_cost": 95
     },
     "logic_feedback": "Comprehensive Guangzhou experience focusing on authentic dim sum culture, historical sites, and modern landmarks with efficient metro usage.",
-    "created_at": "2026-04-01T17:37:48.116446"
+    "created_at": "2026-04-02T19:26:35.521669"
   },
   {
     "tour_id": "guangzhou-budget-food-015",
@@ -2835,7 +2835,7 @@
       "transport_cost": 34
     },
     "logic_feedback": "Budget-friendly food trail maximizing authentic dim sum and street eats across Guangzhou's iconic districts with cheap metro transport.",
-    "created_at": "2026-04-01T17:37:48.116508"
+    "created_at": "2026-04-02T19:26:35.521797"
   },
   {
     "tour_id": "guangzhou-dimsum-foodie-014",
@@ -3339,7 +3339,7 @@
       "transport_cost": 152
     },
     "logic_feedback": "Dim sum and Cantonese cuisine focused tour with multiple historic restaurants and key landmarks, perfect for food lovers.",
-    "created_at": "2026-04-01T17:37:48.116601"
+    "created_at": "2026-04-02T19:26:35.522030"
   },
   {
     "tour_id": "guangzhou-canton-tower-modern-015",
@@ -3698,7 +3698,7 @@
       "transport_cost": 57
     },
     "logic_feedback": "Modern Guangzhou skyline focus with Canton Tower as centerpiece, combined with new CBD architecture and night cruise.",
-    "created_at": "2026-04-01T17:37:48.116666"
+    "created_at": "2026-04-02T19:26:35.522185"
   },
   {
     "tour_id": "guangzhou-canton-tower-015",
@@ -4057,7 +4057,7 @@
       "transport_cost": 43
     },
     "logic_feedback": "Modern Guangzhou focus on Canton Tower, Zhujiang New City architecture, and cultural landmarks with efficient metro usage.",
-    "created_at": "2026-04-01T17:37:48.116733"
+    "created_at": "2026-04-02T19:26:35.522333"
   },
   {
     "tour_id": "shenzhen-tech-shopping-016",
@@ -4545,7 +4545,7 @@
       "transport_cost": 48
     },
     "logic_feedback": "Tech & shopping focused tour centered on Huaqiangbei (world's largest electronics market) with modern city sights and efficient metro usage.",
-    "created_at": "2026-04-01T17:37:48.116824"
+    "created_at": "2026-04-02T19:26:35.522713"
   },
   {
     "tour_id": "shenzhen-border-hongkong-017",
@@ -4904,7 +4904,7 @@
       "transport_cost": 66
     },
     "logic_feedback": "Unique border-crossing experience combining Shenzhen tech/shopping with Hong Kong highlights in one short trip.",
-    "created_at": "2026-04-01T17:37:48.116890"
+    "created_at": "2026-04-02T19:26:35.522955"
   },
   {
     "tour_id": "shenzhen-gadget-hunter-018",
@@ -5247,7 +5247,7 @@
       "transport_cost": 32
     },
     "logic_feedback": "Pure gadget-hunting tour centered on Huaqiangbei – ideal for tech enthusiasts and bargain shoppers from India.",
-    "created_at": "2026-04-01T17:37:48.116953"
+    "created_at": "2026-04-02T19:26:35.523073"
   },
   {
     "tour_id": "shenzhen-innovation-ultra-019",
@@ -5591,7 +5591,7 @@
       "transport_cost": 540
     },
     "logic_feedback": "Ultra-luxury tech tour visiting headquarters/showrooms of Tencent, Huawei, DJI with VIP services and fine dining.",
-    "created_at": "2026-04-01T17:37:48.117030"
+    "created_at": "2026-04-02T19:26:35.523178"
   },
   {
     "tour_id": "shenzhen-budget-tech-020",
@@ -5934,7 +5934,7 @@
       "transport_cost": 63
     },
     "logic_feedback": "Budget-friendly tech shopping tour focused on Huaqiangbei and Dongmen with cheap metro transport and street food.",
-    "created_at": "2026-04-01T17:37:48.117124"
+    "created_at": "2026-04-02T19:26:35.523264"
   },
   {
     "tour_id": "xian-terracotta-family-021",
@@ -6396,7 +6396,7 @@
       "transport_cost": 213
     },
     "logic_feedback": "Family-oriented heritage tour with Terracotta Army as centerpiece, plus city wall biking and Muslim Quarter street food for cultural immersion.",
-    "created_at": "2026-04-01T17:37:48.117209"
+    "created_at": "2026-04-02T19:26:35.523421"
   },
   {
     "tour_id": "xian-terracotta-luxury-022",
@@ -6740,7 +6740,7 @@
       "transport_cost": 560
     },
     "logic_feedback": "Luxury private tour with exclusive access to Terracotta Army, Hanyangling, and city wall biking for premium historical experience.",
-    "created_at": "2026-04-01T17:37:48.117272"
+    "created_at": "2026-04-02T19:26:35.523576"
   },
   {
     "tour_id": "xian-silkroad-budget-023",
@@ -7149,7 +7149,7 @@
       "transport_cost": 126
     },
     "logic_feedback": "Budget Silk Road heritage tour with Terracotta Army, city wall, pagoda, and Muslim Quarter street food using public transport.",
-    "created_at": "2026-04-01T17:37:48.117349"
+    "created_at": "2026-04-02T19:26:35.523665"
   },
   {
     "tour_id": "xian-terracotta-classic-021",
@@ -7632,7 +7632,7 @@
       "transport_cost": 227
     },
     "logic_feedback": "Classic Xi'an heritage tour with Terracotta Army as centerpiece, balanced with city wall, pagoda, and Muslim Quarter food culture.",
-    "created_at": "2026-04-01T17:37:48.117439"
+    "created_at": "2026-04-02T19:26:35.523785"
   },
   {
     "tour_id": "xian-terracotta-budget-022",
@@ -7975,7 +7975,7 @@
       "transport_cost": 42
     },
     "logic_feedback": "Budget-friendly Xi'an tour maximizing Terracotta Army and key cultural sites with public transport and cheap eats.",
-    "created_at": "2026-04-01T17:37:48.117499"
+    "created_at": "2026-04-02T19:26:35.523862"
   },
   {
     "tour_id": "xian-silkroad-luxury-023",
@@ -8463,7 +8463,7 @@
       "transport_cost": 565
     },
     "logic_feedback": "Luxury Silk Road themed tour with Terracotta Army, Han tombs, Tang show, and high-end dining for premium cultural immersion.",
-    "created_at": "2026-04-01T17:37:48.117589"
+    "created_at": "2026-04-02T19:26:35.523952"
   },
   {
     "tour_id": "hangzhou-westlake-classic-024",
@@ -8967,7 +8967,7 @@
       "transport_cost": 565
     },
     "logic_feedback": "Classic Hangzhou tour combining UNESCO West Lake scenery, authentic Longjing tea experience, and modern e-commerce glimpse.",
-    "created_at": "2026-04-01T17:37:48.117683"
+    "created_at": "2026-04-02T19:26:35.524038"
   },
   {
     "tour_id": "hangzhou-budget-westlake-025",
@@ -9310,7 +9310,7 @@
       "transport_cost": 20
     },
     "logic_feedback": "Budget version focusing on West Lake scenery, Longjing tea village, and key temples with public transport and street food.",
-    "created_at": "2026-04-01T17:37:48.117745"
+    "created_at": "2026-04-02T19:26:35.524095"
   },
   {
     "tour_id": "hangzhou-westlake-romantic-026",
@@ -9820,7 +9820,7 @@
       "transport_cost": 500
     },
     "logic_feedback": "Romantic luxury version – perfect for couples, with private boat, sunset cruise, intimate tea experience and high-end lake-view stay.",
-    "created_at": "2026-04-01T17:37:48.117842"
+    "created_at": "2026-04-02T19:26:35.524200"
   },
   {
     "tour_id": "hangzhou-budget-tea-027",
@@ -10163,7 +10163,7 @@
       "transport_cost": 25
     },
     "logic_feedback": "Budget version – great value for money, full West Lake experience + Longjing tea village with public transport & street food.",
-    "created_at": "2026-04-01T17:37:48.117932"
+    "created_at": "2026-04-02T19:26:35.524260"
   },
   {
     "tour_id": "hangzhou-westlake-budget-027",
@@ -10506,7 +10506,7 @@
       "transport_cost": 20
     },
     "logic_feedback": "Budget-friendly Hangzhou tour focusing on West Lake scenery and Longjing tea village using public transport and street food.",
-    "created_at": "2026-04-01T17:37:48.117998"
+    "created_at": "2026-04-02T19:26:35.524326"
   },
   {
     "tour_id": "suzhou-classical-gardens-028",
@@ -10994,7 +10994,7 @@
       "transport_cost": 265
     },
     "logic_feedback": "Classic Suzhou garden & canal tour with major UNESCO gardens, canal boat ride, and traditional cuisine.",
-    "created_at": "2026-04-01T17:37:48.118087"
+    "created_at": "2026-04-02T19:26:35.524409"
   },
   {
     "tour_id": "suzhou-budget-gardens-029",
@@ -11337,7 +11337,7 @@
       "transport_cost": 17
     },
     "logic_feedback": "Budget Suzhou tour covering major UNESCO gardens and canals with public transport and street food.",
-    "created_at": "2026-04-01T17:37:48.118149"
+    "created_at": "2026-04-02T19:26:35.524467"
   },
   {
     "tour_id": "suzhou-gardens-romantic-030",
@@ -11847,7 +11847,7 @@
       "transport_cost": 520
     },
     "logic_feedback": "Romantic-focused Suzhou tour with intimate gardens, canal boat ride, night views, and couple-friendly dining.",
-    "created_at": "2026-04-01T17:37:48.118243"
+    "created_at": "2026-04-02T19:26:35.524558"
   },
   {
     "tour_id": "suzhou-budget-canals-031",
@@ -12190,7 +12190,7 @@
       "transport_cost": 22
     },
     "logic_feedback": "Budget Suzhou tour covering major UNESCO gardens and Pingjiang canal area using metro and cheap eats.",
-    "created_at": "2026-04-01T17:37:48.118306"
+    "created_at": "2026-04-02T19:26:35.524612"
   },
   {
     "tour_id": "luoyang-longmen-grottoes-032",
@@ -12678,7 +12678,7 @@
       "transport_cost": 251
     },
     "logic_feedback": "Classic Luoyang tour centered on Longmen Grottoes (UNESCO), White Horse Temple (first Buddhist temple in China), and peony gardens.",
-    "created_at": "2026-04-01T17:37:48.118398"
+    "created_at": "2026-04-02T19:26:35.524705"
   },
   {
     "tour_id": "luoyang-peony-budget-033",
@@ -13021,7 +13021,7 @@
       "transport_cost": 28
     },
     "logic_feedback": "Budget Luoyang tour covering Longmen Grottoes, Peony Garden, White Horse Temple with public transport and cheap local food.",
-    "created_at": "2026-04-01T17:37:48.118467"
+    "created_at": "2026-04-02T19:26:35.524762"
   },
   {
     "tour_id": "luoyang-peony-luxury-034",
@@ -13531,7 +13531,7 @@
       "transport_cost": 460
     },
     "logic_feedback": "Luxury Luoyang tour during peony season with VIP access to Longmen Grottoes, White Horse Temple, and premium peony garden experiences.",
-    "created_at": "2026-04-01T17:37:48.118568"
+    "created_at": "2026-04-02T19:26:35.525079"
   },
   {
     "tour_id": "luoyang-longmen-peony-035",
@@ -14041,7 +14041,7 @@
       "transport_cost": 250
     },
     "logic_feedback": "Spring peony season focused tour with Longmen Grottoes, White Horse Temple, and full peony garden experience.",
-    "created_at": "2026-04-01T17:37:48.119145"
+    "created_at": "2026-04-02T19:26:35.525183"
   },
   {
     "tour_id": "luoyang-longmen-peony-family-035",
@@ -14531,7 +14531,7 @@
       "transport_cost": 250
     },
     "logic_feedback": "Family tour during peak peony blooming season, combining Longmen Grottoes, National Peony Garden, and White Horse Temple with comfortable private transfers.",
-    "created_at": "2026-04-01T17:37:48.119234"
+    "created_at": "2026-04-02T19:26:35.525267"
   },
   {
     "tour_id": "luoyang-longmen-solo-budget-036",
@@ -14874,7 +14874,7 @@
       "transport_cost": 28
     },
     "logic_feedback": "Budget solo tour focusing on Longmen Grottoes, peony garden, and White Horse Temple using public buses and affordable street food.",
-    "created_at": "2026-04-01T17:37:48.119295"
+    "created_at": "2026-04-02T19:26:35.525324"
   },
   {
     "tour_id": "luoyang-longmen-spring-037",
@@ -15362,7 +15362,7 @@
       "transport_cost": 260
     },
     "logic_feedback": "Peony blooming season tour focusing on Longmen Grottoes, National Peony Garden, and the first Buddhist temple, suitable for couples or small groups.",
-    "created_at": "2026-04-01T17:37:48.119379"
+    "created_at": "2026-04-02T19:26:35.525404"
   },
   {
     "tour_id": "luoyang-longmen-solo-spring-036",
@@ -15705,7 +15705,7 @@
       "transport_cost": 28
     },
     "logic_feedback": "Budget spring season tour focusing on Longmen Grottoes, peony garden, and White Horse Temple using public buses and affordable street food.",
-    "created_at": "2026-04-01T17:37:48.119439"
+    "created_at": "2026-04-02T19:26:35.525469"
   },
   {
     "tour_id": "luoyang-longmen-luxury-spring-037",
@@ -16215,7 +16215,7 @@
       "transport_cost": 460
     },
     "logic_feedback": "Luxury peony season tour with VIP access to Longmen Grottoes, National Peony Garden, and White Horse Temple, featuring limousine service.",
-    "created_at": "2026-04-01T17:37:48.119542"
+    "created_at": "2026-04-02T19:26:35.525560"
   },
   {
     "tour_id": "chengdu-panda-sichuan-038",
@@ -16719,7 +16719,7 @@
       "transport_cost": 385
     },
     "logic_feedback": "Balanced tour featuring adorable giant pandas and fiery Sichuan cuisine, combining ancient streets, Haidilao hotpot, and shopping.",
-    "created_at": "2026-04-01T17:37:48.119636"
+    "created_at": "2026-04-02T19:26:35.525652"
   },
   {
     "tour_id": "chengdu-panda-budget-039",
@@ -17062,7 +17062,7 @@
       "transport_cost": 27
     },
     "logic_feedback": "Budget tour for panda lovers and spicy food enthusiasts, using metro/public buses and street dining.",
-    "created_at": "2026-04-01T17:37:48.119696"
+    "created_at": "2026-04-02T19:26:35.525708"
   },
   {
     "tour_id": "zhangjiajie-avatar-glassbridge-040",
@@ -17572,7 +17572,7 @@
       "transport_cost": 450
     },
     "logic_feedback": "Majestic nature tour of Zhangjiajie featuring famous Avatar landscapes, world's longest glass bridge, and local cuisine.",
-    "created_at": "2026-04-01T17:37:48.119789"
+    "created_at": "2026-04-02T19:26:35.525798"
   },
   {
     "tour_id": "zhangjiajie-budget-avatar-041",
@@ -17915,7 +17915,7 @@
       "transport_cost": 40
     },
     "logic_feedback": "Budget tour focusing on Avatar scenery, glass bridge, and main highlights of Zhangjiajie using public buses.",
-    "created_at": "2026-04-01T17:37:48.119851"
+    "created_at": "2026-04-02T19:26:35.525869"
   },
   {
     "tour_id": "zhangjiajie-avatar-glassbridge-042",
@@ -18425,7 +18425,7 @@
       "transport_cost": 450
     },
     "logic_feedback": "Tour focusing on majestic Avatar landscapes, world's longest glass bridge, and main highlights of Zhangjiajie with comfortable private transfers.",
-    "created_at": "2026-04-01T17:37:48.119941"
+    "created_at": "2026-04-02T19:26:35.525965"
   },
   {
     "tour_id": "guilin-li-river-classic-043",
@@ -18935,7 +18935,7 @@
       "transport_cost": 400
     },
     "logic_feedback": "Classic Guilin tour featuring Li River cruise, Yangshuo countryside cycling, and iconic karst scenery.",
-    "created_at": "2026-04-01T17:37:48.120046"
+    "created_at": "2026-04-02T19:26:35.526054"
   },
   {
     "tour_id": "guilin-li-river-budget-043",
@@ -19278,7 +19278,7 @@
       "transport_cost": 45
     },
     "logic_feedback": "Most budget-friendly tour for Li River scenery, using traditional bamboo rafts and public buses, focusing on Guilin's iconic landscapes.",
-    "created_at": "2026-04-01T17:37:48.120107"
+    "created_at": "2026-04-02T19:26:35.526113"
   },
   {
     "tour_id": "guilin-li-river-romantic-044",
@@ -19788,7 +19788,7 @@
       "transport_cost": 450
     },
     "logic_feedback": "Romantic tour designed for couples, featuring Li River cruise, tandem cycling, Moon Hill sunset, and beautiful mountain-view hotels.",
-    "created_at": "2026-04-01T17:37:48.120199"
+    "created_at": "2026-04-02T19:26:35.526204"
   },
   {
     "tour_id": "guilin-li-river-family-045",
@@ -20156,7 +20156,7 @@
       "transport_cost": 410
     },
     "logic_feedback": "Family-friendly tour with gentle activities suitable for young children, including Li River cruise and safe countryside cycling.",
-    "created_at": "2026-04-01T17:37:48.120265"
+    "created_at": "2026-04-02T19:26:35.526272"
   },
   {
     "tour_id": "kunming-spring-city-classic-046",
@@ -20666,7 +20666,7 @@
       "transport_cost": 410
     },
     "logic_feedback": "Classic Kunming tour during eternal spring season, combining Stone Forest, Dianchi Lake, and Yunnan ethnic culture.",
-    "created_at": "2026-04-01T17:37:48.120396"
+    "created_at": "2026-04-02T19:26:35.526377"
   },
   {
     "tour_id": "kunming-spring-budget-045",
@@ -21009,7 +21009,7 @@
       "transport_cost": 40
     },
     "logic_feedback": "Budget tour exploring Kunming in spring season, focusing on Stone Forest, Green Lake, and Botanical Garden using public transportation.",
-    "created_at": "2026-04-01T17:37:48.120461"
+    "created_at": "2026-04-02T19:26:35.526435"
   },
   {
     "tour_id": "kunming-spring-romantic-047",
@@ -21519,7 +21519,7 @@
       "transport_cost": 480
     },
     "logic_feedback": "Romantic tour for couples, focusing on Green Lake, Stone Forest, and Dianchi Lake sunset with beautiful lake-view hotel.",
-    "created_at": "2026-04-01T17:37:48.120549"
+    "created_at": "2026-04-02T19:26:35.526519"
   },
   {
     "tour_id": "kunming-spring-family-048",
@@ -21887,7 +21887,7 @@
       "transport_cost": 425
     },
     "logic_feedback": "Family tour exploring Kunming in spring, with gentle activities suitable for young children, including Stone Forest and Green Lake.",
-    "created_at": "2026-04-01T17:37:48.120610"
+    "created_at": "2026-04-02T19:26:35.526581"
   },
   {
     "tour_id": "kunming-spring-budget-solo-049",
@@ -22230,7 +22230,7 @@
       "transport_cost": 40
     },
     "logic_feedback": "Budget solo tour exploring Kunming in spring, focusing on Stone Forest, Green Lake, and Botanical Garden using public transportation.",
-    "created_at": "2026-04-01T17:37:48.120746"
+    "created_at": "2026-04-02T19:26:35.526643"
   },
   {
     "tour_id": "sanya-hawaii-resort-luxury-050",
@@ -22740,7 +22740,7 @@
       "transport_cost": 530
     },
     "logic_feedback": "Premium beach resort tour at the most beautiful Yalong Bay in Sanya, The Ritz-Carlton 5-star hotel, focusing on relaxation, spa and fresh seafood cuisine.",
-    "created_at": "2026-04-01T17:37:48.120842"
+    "created_at": "2026-04-02T19:26:35.526736"
   },
   {
     "tour_id": "sanya-budget-beach-051",
@@ -23083,7 +23083,7 @@
       "transport_cost": 45
     },
     "logic_feedback": "Budget tour in Sanya focusing on Dadonghai Beach and Sanya Bay, using public transportation and affordable local dining.",
-    "created_at": "2026-04-01T17:37:48.120899"
+    "created_at": "2026-04-02T19:26:35.526799"
   },
   {
     "tour_id": "harbin-ice-festival-classic-052",
@@ -23593,7 +23593,7 @@
       "transport_cost": 420
     },
     "logic_feedback": "Classic Harbin winter tour focusing on the International Ice & Snow Festival, Russian architecture, and dazzling nighttime ice festival experience.",
-    "created_at": "2026-04-01T17:37:48.120988"
+    "created_at": "2026-04-02T19:26:35.526911"
   },
   {
     "tour_id": "harbin-ice-festival-budget-053",
@@ -23936,7 +23936,7 @@
       "transport_cost": 45
     },
     "logic_feedback": "Budget winter ice festival tour in Harbin using public transportation, focusing on the ice festival and Russian street.",
-    "created_at": "2026-04-01T17:37:48.121048"
+    "created_at": "2026-04-02T19:26:35.526969"
   },
   {
     "tour_id": "harbin-ice-festival-family-054",
@@ -24304,7 +24304,7 @@
       "transport_cost": 390
     },
     "logic_feedback": "Family-friendly Harbin winter ice & snow festival tour with gentle activities suitable for young children, including the ice festival and Russian street.",
-    "created_at": "2026-04-01T17:37:48.121114"
+    "created_at": "2026-04-02T19:26:35.527035"
   },
   {
     "tour_id": "harbin-ice-festival-premium-055",
@@ -24836,7 +24836,7 @@
       "transport_cost": 500
     },
     "logic_feedback": "Premium Harbin winter ice festival tour with VIP festival tickets, 5-star hotel, VIP transfers, focused on luxury experience and Russian architecture.",
-    "created_at": "2026-04-01T17:37:48.121227"
+    "created_at": "2026-04-02T19:26:35.527132"
   },
   {
     "tour_id": "harbin-ice-festival-winter-romantic-056",
@@ -25224,7 +25224,7 @@
       "transport_cost": 500
     },
     "logic_feedback": "Romantic winter Harbin tour focused on nighttime ice festival, Russian cathedral, candlelit dinners, and 5-star hotel.",
-    "created_at": "2026-04-01T17:37:48.121295"
+    "created_at": "2026-04-02T19:26:35.527208"
   },
   {
     "tour_id": "harbin-ice-festival-winter-luxury-057",
@@ -25778,7 +25778,7 @@
       "transport_cost": 500
     },
     "logic_feedback": "Premium Harbin winter ice festival tour with VIP festival tickets, 5-star hotel, VIP transfers, focused on luxury experience and Russian architecture.",
-    "created_at": "2026-04-01T17:37:48.121390"
+    "created_at": "2026-04-02T19:26:35.527305"
   },
   {
     "tour_id": "harbin-ice-festival-winter-romantic-058",
@@ -26166,7 +26166,7 @@
       "transport_cost": 500
     },
     "logic_feedback": "Romantic winter Harbin tour focused on nighttime ice festival, Russian cathedral, candlelit dinners, and 5-star hotel.",
-    "created_at": "2026-04-01T17:37:48.121454"
+    "created_at": "2026-04-02T19:26:35.527374"
   },
   {
     "tour_id": "harbin-ice-festival-winter-family-059",
@@ -26534,7 +26534,7 @@
       "transport_cost": 390
     },
     "logic_feedback": "Family-oriented winter ice and snow festival Harbin tour with gentle activities suitable for children, ice festival highlights, and Russian street experiences.",
-    "created_at": "2026-04-01T17:37:48.121516"
+    "created_at": "2026-04-02T19:26:35.527436"
   },
   {
     "tour_id": "harbin-ice-festival-romantic-winter-060",
@@ -26922,7 +26922,7 @@
       "transport_cost": 480
     },
     "logic_feedback": "Romantic winter escape to the world's largest Ice Festival in Harbin, perfect for couples with candlelight dinners, illuminated ice palaces at night, and classic Russian architecture.",
-    "created_at": "2026-04-01T17:37:48.121583"
+    "created_at": "2026-04-02T19:26:35.527506"
   },
   {
     "tour_id": "harbin-ice-festival-winter-family-060",
@@ -27290,7 +27290,7 @@
       "transport_cost": 390
     },
     "logic_feedback": "Family-friendly winter trip to Harbin Ice Festival with child-safe activities, warm meals, family suites and indoor pool access during freezing temperatures.",
-    "created_at": "2026-04-01T17:37:48.121645"
+    "created_at": "2026-04-02T19:26:35.527568"
   },
   {
     "tour_id": "harbin-ice-festival-budget-winter-061",
@@ -27633,7 +27633,7 @@
       "transport_cost": 45
     },
     "logic_feedback": "Budget winter trip to experience Harbin Ice Festival with public transport, cheap local food and central location accommodation.",
-    "created_at": "2026-04-01T17:37:48.121704"
+    "created_at": "2026-04-02T19:26:35.527633"
   },
   {
     "tour_id": "beijing-classic-europe-058",
@@ -28265,7 +28265,7 @@
       "transport_cost": 700
     },
     "logic_feedback": "Classic Beijing tour for European travelers: Great Wall, Forbidden City, Temple of Heaven, Hutong, suitable for first-time visitors from Europe.",
-    "created_at": "2026-04-01T17:37:48.121819"
+    "created_at": "2026-04-02T19:26:35.527752"
   },
   {
     "tour_id": "shanghai-modern-europe-059",
@@ -28775,7 +28775,7 @@
       "transport_cost": 425
     },
     "logic_feedback": "Modern Shanghai tour with The Bund, Yu Garden, French Concession, and water town day trip - perfect for European travelers wanting city + traditional contrast.",
-    "created_at": "2026-04-01T17:37:48.121908"
+    "created_at": "2026-04-02T19:26:35.527981"
   },
   {
     "tour_id": "guilin-yangshuo-nature-eu-060",
@@ -29429,7 +29429,7 @@
       "transport_cost": 500
     },
     "logic_feedback": "Nature-focused Guilin & Yangshuo tour for European travelers: Li River cruise, karst mountains, cycling, bamboo raft - perfect escape from city life.",
-    "created_at": "2026-04-01T17:37:48.122194"
+    "created_at": "2026-04-02T19:26:35.528114"
   },
   {
     "tour_id": "chengdu-panda-africa-061",
@@ -29917,7 +29917,7 @@
       "transport_cost": 390
     },
     "logic_feedback": "Chengdu pandas & Sichuan culture tour for African travelers: panda base, Leshan Buddha, hotpot, face-changing show - unique and accessible from Johannesburg.",
-    "created_at": "2026-04-01T17:37:48.122295"
+    "created_at": "2026-04-02T19:26:35.528203"
   },
   {
     "tour_id": "xi-an-terracotta-australia-062",
@@ -30549,7 +30549,7 @@
       "transport_cost": 690
     },
     "logic_feedback": "Xi'an historical tour for Australian travelers: Terracotta Warriors, City Wall, Muslim Quarter food, Tang Dynasty show - perfect for history lovers.",
-    "created_at": "2026-04-01T17:37:48.122408"
+    "created_at": "2026-04-02T19:26:35.528326"
   },
   {
     "tour_id": "hangzhou-west-lake-italy-063",
@@ -31059,7 +31059,7 @@
       "transport_cost": 400
     },
     "logic_feedback": "Romantic Hangzhou tour for Italian travelers: UNESCO West Lake, tea culture, temples, scenic beauty - perfect poetic escape.",
-    "created_at": "2026-04-01T17:37:48.122507"
+    "created_at": "2026-04-02T19:26:35.528426"
   },
   {
     "tour_id": "zhangjiajie-avatar-canada-064",
@@ -31691,7 +31691,7 @@
       "transport_cost": 640
     },
     "logic_feedback": "Epic Zhangjiajie nature tour for Canadian travelers: Avatar mountains, glass bridge, Tianmen Cave - breathtaking scenery and adventure.",
-    "created_at": "2026-04-01T17:37:48.122622"
+    "created_at": "2026-04-02T19:26:35.528538"
   },
   {
     "tour_id": "shanghai-quick-city-065",
@@ -32079,7 +32079,7 @@
       "transport_cost": 200
     },
     "logic_feedback": "Short & sweet Shanghai city tour for quick getaway: The Bund, Yu Garden, French Concession, Oriental Pearl - ideal for first-timers.",
-    "created_at": "2026-04-01T17:37:48.122690"
+    "created_at": "2026-04-02T19:26:35.528613"
   },
   {
     "tour_id": "beijing-express-066",
@@ -32611,7 +32611,7 @@
       "transport_cost": 540
     },
     "logic_feedback": "Fast-track Beijing highlights tour for Middle East travelers: Great Wall, Forbidden City, Tiananmen, Temple of Heaven - maximum sightseeing in short time.",
-    "created_at": "2026-04-01T17:37:48.122786"
+    "created_at": "2026-04-02T19:26:35.528707"
   },
   {
     "tour_id": "guilin-short-nature-067",
@@ -32999,7 +32999,7 @@
       "transport_cost": 350
     },
     "logic_feedback": "Short Guilin nature escape for Southeast Asian travelers: Li River cruise, karst scenery, Elephant Trunk Hill - perfect weekend getaway.",
-    "created_at": "2026-04-01T17:37:48.122875"
+    "created_at": "2026-04-02T19:26:35.528774"
   },
   {
     "tour_id": "shanghai-group-korea-069",
@@ -33412,7 +33412,7 @@
       "transport_cost": 600
     },
     "logic_feedback": "Group tour to Shanghai for 4-6 people from Korea: modern skyline, classical garden, water town day trip, suitable for friends/family groups.",
-    "created_at": "2026-04-01T17:37:48.122953"
+    "created_at": "2026-04-02T19:26:35.528879"
   },
   {
     "tour_id": "beijing-group-japan-070",
@@ -34070,7 +34070,7 @@
       "transport_cost": 770
     },
     "logic_feedback": "Classic Beijing group tour for 4-6 people from Japan: Great Wall, Forbidden City, hutong experience, suitable for friends or family groups.",
-    "created_at": "2026-04-01T17:37:48.123071"
+    "created_at": "2026-04-02T19:26:35.529000"
   },
   {
     "tour_id": "chengdu-panda-group-ph-071",
@@ -34561,7 +34561,7 @@
       "transport_cost": 470
     },
     "logic_feedback": "Fun Chengdu group tour for 4-6 people from Philippines: pandas, hotpot, Sichuan culture - perfect for foodies and animal lovers.",
-    "created_at": "2026-04-01T17:37:48.123158"
+    "created_at": "2026-04-02T19:26:35.529090"
   },
   {
     "tour_id": "paris-citybreak-001-2026",
@@ -35025,7 +35025,7 @@
       "transport_cost": 698
     },
     "logic_feedback": "Efficient city break hitting top icons with minimal travel. Perfect for first-timers from Asia, leveraging direct flights and central hotel.",
-    "created_at": "2026-04-01T17:37:48.123251"
+    "created_at": "2026-04-02T19:26:35.529183"
   },
   {
     "tour_id": "paris-citybreak-002-2026",
@@ -35570,7 +35570,7 @@
       "transport_cost": 520
     },
     "logic_feedback": "Family-paced with Disney magic and central sights. Eurostar from London for easy access.",
-    "created_at": "2026-04-01T17:37:48.123356"
+    "created_at": "2026-04-02T19:26:35.529295"
   },
   {
     "tour_id": "paris-citybreak-003-2026",
@@ -35969,7 +35969,7 @@
       "transport_cost": 780
     },
     "logic_feedback": "Premium experience with art, fine dining, and luxury. Direct flights from NYC for US couples.",
-    "created_at": "2026-04-01T17:37:48.123428"
+    "created_at": "2026-04-02T19:26:35.529369"
   },
   {
     "tour_id": "paris-citybreak-004-2026",
@@ -36421,7 +36421,7 @@
       "transport_cost": 1138
     },
     "logic_feedback": "Food-focused itinerary with markets, tastings, and bistros. Ideal for culinary enthusiasts from Vietnam, with direct flights.",
-    "created_at": "2026-04-01T17:37:48.123520"
+    "created_at": "2026-04-02T19:26:35.529460"
   },
   {
     "tour_id": "paris-citybreak-005-2026",
@@ -36968,7 +36968,7 @@
       "transport_cost": 354
     },
     "logic_feedback": "Art-centric tour with classic and modern museums. Suited for European travelers with short flights.",
-    "created_at": "2026-04-01T17:37:48.123655"
+    "created_at": "2026-04-02T19:26:35.529583"
   },
   {
     "tour_id": "paris-citybreak-006-2026",
@@ -37373,7 +37373,7 @@
       "transport_cost": 2462
     },
     "logic_feedback": "Shopping extravaganza with luxury avenues and outlets. Perfect for fashion lovers from afar, with long-haul flights.",
-    "created_at": "2026-04-01T17:37:48.123737"
+    "created_at": "2026-04-02T19:26:35.529662"
   },
   {
     "tour_id": "paris-citybreak-007-2026",
@@ -37787,7 +37787,7 @@
       "transport_cost": 1840
     },
     "logic_feedback": "Romantic-focused itinerary with sunset spots, private boat, and intimate dinners. Ideal for couples from Asia with direct flights.",
-    "created_at": "2026-04-01T17:37:48.123821"
+    "created_at": "2026-04-02T19:26:35.529751"
   },
   {
     "tour_id": "paris-citybreak-008-2026",
@@ -38346,7 +38346,7 @@
       "transport_cost": 480
     },
     "logic_feedback": "Off-the-beaten-path itinerary for travelers wanting authentic local Paris life. Good for Middle East departure with short flight.",
-    "created_at": "2026-04-01T17:37:48.123941"
+    "created_at": "2026-04-02T19:26:35.529872"
   },
   {
     "tour_id": "paris-citybreak-009-2026",
@@ -38762,7 +38762,7 @@
       "transport_cost": 332
     },
     "logic_feedback": "Budget-friendly essentials without sacrificing Paris magic. Great for Southeast Asia travelers with affordable flights.",
-    "created_at": "2026-04-01T17:37:48.124039"
+    "created_at": "2026-04-02T19:26:35.529952"
   },
   {
     "tour_id": "nice-citybreak-001-2026",
@@ -39198,7 +39198,7 @@
       "transport_cost": 715
     },
     "logic_feedback": "Compact Riviera intro with beaches, Old Town, and short Èze trip. Efficient for long-haul from Asia.",
-    "created_at": "2026-04-01T17:37:48.124132"
+    "created_at": "2026-04-02T19:26:35.530042"
   },
   {
     "tour_id": "nice-citybreak-002-2026",
@@ -39683,7 +39683,7 @@
       "transport_cost": 480
     },
     "logic_feedback": "Family-paced with beaches, short trips, and easy transport. Eurostar/flight from London convenient.",
-    "created_at": "2026-04-01T17:37:48.124249"
+    "created_at": "2026-04-02T19:26:35.530166"
   },
   {
     "tour_id": "nice-citybreak-003-2026",
@@ -40066,7 +40066,7 @@
       "transport_cost": 720
     },
     "logic_feedback": "Premium Riviera with luxury hotel, Monaco glamour. Direct transatlantic flights from NYC.",
-    "created_at": "2026-04-01T17:37:48.124335"
+    "created_at": "2026-04-02T19:26:35.530248"
   },
   {
     "tour_id": "nice-citybreak-010-2026",
@@ -40492,7 +40492,7 @@
       "transport_cost": 975
     },
     "logic_feedback": "Pure relaxation tour focused on beach, luxury hotel, and slow-paced Riviera life. Ideal for couples seeking calm escape.",
-    "created_at": "2026-04-01T17:37:48.124499"
+    "created_at": "2026-04-02T19:26:35.530401"
   },
   {
     "tour_id": "nice-citybreak-011-2026",
@@ -41031,7 +41031,7 @@
       "transport_cost": 980
     },
     "logic_feedback": "Food-centric tour highlighting Niçoise cuisine, markets, and authentic eateries. Great for groups of friends.",
-    "created_at": "2026-04-01T17:37:48.124665"
+    "created_at": "2026-04-02T19:26:35.530515"
   },
   {
     "tour_id": "paris-citybreak-010-2026",
@@ -41453,7 +41453,7 @@
       "transport_cost": 1493
     },
     "logic_feedback": "Winter-themed tour with Christmas lights, markets, and cozy Parisian vibes. Perfect for families or friends from warm climates.",
-    "created_at": "2026-04-01T17:37:48.124746"
+    "created_at": "2026-04-02T19:26:35.530630"
   },
   {
     "tour_id": "paris-citybreak-011-2026",
@@ -42000,7 +42000,7 @@
       "transport_cost": 1415
     },
     "logic_feedback": "In-depth art-focused tour covering major museums + free gems. Perfect for art lovers from Asia with direct flights.",
-    "created_at": "2026-04-01T17:37:48.124848"
+    "created_at": "2026-04-02T19:26:35.530798"
   },
   {
     "tour_id": "paris-citybreak-012-2026",
@@ -42421,7 +42421,7 @@
       "transport_cost": 1201
     },
     "logic_feedback": "Ultimate shopping tour covering top luxury districts and department stores. Ideal for fashion enthusiasts from Southeast Asia.",
-    "created_at": "2026-04-01T17:37:48.124928"
+    "created_at": "2026-04-02T19:26:35.530903"
   },
   {
     "tour_id": "marseille-citybreak-001-2026",
@@ -42841,7 +42841,7 @@
       "transport_cost": 744
     },
     "logic_feedback": "Essential Marseille intro with Provençal culture, Vieux Port, MuCEM, and Calanques nature. Efficient for long-haul from Asia.",
-    "created_at": "2026-04-01T17:37:48.125010"
+    "created_at": "2026-04-02T19:26:35.530994"
   },
   {
     "tour_id": "marseille-citybreak-002-2026",
@@ -43358,7 +43358,7 @@
       "transport_cost": 450
     },
     "logic_feedback": "Family-oriented with easy sights, beach play, and short boat trips. Convenient short flight from Spain.",
-    "created_at": "2026-04-01T17:37:48.125152"
+    "created_at": "2026-04-02T19:26:35.531105"
   },
   {
     "tour_id": "marseille-citybreak-003-2026",
@@ -43779,7 +43779,7 @@
       "transport_cost": 358
     },
     "logic_feedback": "Provençal culture & food tour with authentic Marseille flavors. Short flight from Germany ideal for Europeans.",
-    "created_at": "2026-04-01T17:37:48.125243"
+    "created_at": "2026-04-02T19:26:35.531191"
   },
   {
     "tour_id": "marseille-citybreak-004-2026",
@@ -44177,7 +44177,7 @@
       "transport_cost": 822
     },
     "logic_feedback": "Coastal and nature-focused tour with beaches, Calanques boat, and scenic walks. Perfect for relaxation and sea lovers from Asia.",
-    "created_at": "2026-04-01T17:37:48.125318"
+    "created_at": "2026-04-02T19:26:35.531517"
   },
   {
     "tour_id": "marseille-citybreak-005-2026",
@@ -44694,7 +44694,7 @@
       "transport_cost": 450
     },
     "logic_feedback": "Foodie tour with authentic Marseille bouillabaisse, markets, and Provençal flavors. Short flight from Spain perfect for growth market.",
-    "created_at": "2026-04-01T17:37:48.125618"
+    "created_at": "2026-04-02T19:26:35.531624"
   },
   {
     "tour_id": "marseille-citybreak-006-2026",
@@ -45091,7 +45091,7 @@
       "transport_cost": 328
     },
     "logic_feedback": "Urban art & modern culture tour focusing on Marseille's creative side. Short flight from Germany ideal for solo European travelers.",
-    "created_at": "2026-04-01T17:37:48.125691"
+    "created_at": "2026-04-02T19:26:35.531713"
   },
   {
     "tour_id": "cannes-citybreak-001-2026",
@@ -45549,7 +45549,7 @@
       "transport_cost": 2300
     },
     "logic_feedback": "Ultra-luxury Cannes experience with La Croisette, red carpet, yacht views and Michelin dining. Ideal for high-end couples from Asia.",
-    "created_at": "2026-04-01T17:37:48.125778"
+    "created_at": "2026-04-02T19:26:35.531820"
   },
   {
     "tour_id": "cannes-citybreak-002-2026",
@@ -46056,7 +46056,7 @@
       "transport_cost": 850
     },
     "logic_feedback": "Glamour tour inspired by Cannes Film Festival vibe, red carpet, luxury and nightlife. Perfect for young groups from Asia.",
-    "created_at": "2026-04-01T17:37:48.125869"
+    "created_at": "2026-04-02T19:26:35.531946"
   },
   {
     "tour_id": "cannes-citybreak-003-2026",
@@ -46396,7 +46396,7 @@
       "transport_cost": 730
     },
     "logic_feedback": "Budget-friendly Cannes with free glamour spots and beaches. Great for young travelers wanting Riviera vibe at lower cost.",
-    "created_at": "2026-04-01T17:37:48.125928"
+    "created_at": "2026-04-02T19:26:35.532020"
   },
   {
     "tour_id": "cannes-citybreak-004-2026",
@@ -46860,7 +46860,7 @@
       "transport_cost": 780
     },
     "logic_feedback": "Sunset & nightlife-focused tour with beach clubs, rooftop bars and famous Cannes clubs. Perfect for young groups from Asia.",
-    "created_at": "2026-04-01T17:37:48.126008"
+    "created_at": "2026-04-02T19:26:35.532109"
   },
   {
     "tour_id": "larochelle-citybreak-003-2026",
@@ -47260,7 +47260,7 @@
       "transport_cost": 518
     },
     "logic_feedback": "Budget Atlantic explorer with free port walks, public beach, and towers. Affordable for groups from Southeast Asia.",
-    "created_at": "2026-04-01T17:37:48.126085"
+    "created_at": "2026-04-02T19:26:35.532190"
   },
   {
     "tour_id": "larochelle-citybreak-002-2026",
@@ -47642,7 +47642,7 @@
       "transport_cost": 962
     },
     "logic_feedback": "Romantic Atlantic coast tour with harbor sunsets, towers and Île de Ré escape. Ideal for couples from Asia seeking charm & intimacy.",
-    "created_at": "2026-04-01T17:37:48.126171"
+    "created_at": "2026-04-02T19:26:35.532267"
   },
   {
     "tour_id": "larochelle-citybreak-001-2026",
@@ -48064,7 +48064,7 @@
       "transport_cost": 1517
     },
     "logic_feedback": "Family-friendly historic port tour with towers, aquarium, and short Île de Ré trip. Long-haul from Asia with focus on Atlantic charm.",
-    "created_at": "2026-04-01T17:37:48.126250"
+    "created_at": "2026-04-02T19:26:35.532375"
   },
   {
     "tour_id": "lyon-citybreak-001-2026",
@@ -48484,7 +48484,7 @@
       "transport_cost": 1415
     },
     "logic_feedback": "Romantic gastronomy tour focusing on Presqu’île, bouchons and Lyon’s food capital status. Long-haul from Asia with luxury touches.",
-    "created_at": "2026-04-01T17:37:48.126349"
+    "created_at": "2026-04-02T19:26:35.532470"
   },
   {
     "tour_id": "lyon-citybreak-002-2026",
@@ -48925,7 +48925,7 @@
       "transport_cost": 420
     },
     "logic_feedback": "Family cultural tour with parks, basilica, Roman ruins and Presqu’île charm. Short flight from Spain.",
-    "created_at": "2026-04-01T17:37:48.126428"
+    "created_at": "2026-04-02T19:26:35.532551"
   },
   {
     "tour_id": "lyon-citybreak-003-2026",
@@ -49346,7 +49346,7 @@
       "transport_cost": 1061
     },
     "logic_feedback": "Food & silk heritage tour with markets, bouchons and traboules. Affordable for groups from Southeast Asia.",
-    "created_at": "2026-04-01T17:37:48.126517"
+    "created_at": "2026-04-02T19:26:35.532645"
   },
   {
     "tour_id": "bordeaux-citybreak-001-2026",
@@ -49766,7 +49766,7 @@
       "transport_cost": 1509
     },
     "logic_feedback": "Romantic wine capital tour with Cité du Vin, Presqu’île, and Saint-Émilion day trip. Perfect for couples from Asia seeking luxury & romance.",
-    "created_at": "2026-04-01T17:37:48.126598"
+    "created_at": "2026-04-02T19:26:35.532769"
   },
   {
     "tour_id": "bordeaux-citybreak-003-2026",
@@ -50150,7 +50150,7 @@
       "transport_cost": 776
     },
     "logic_feedback": "Wine trail tour with Cité du Vin, Médoc vineyards and tastings. Great for groups from Asia loving Bordeaux wines.",
-    "created_at": "2026-04-01T17:37:48.126674"
+    "created_at": "2026-04-02T19:26:35.532913"
   },
   {
     "tour_id": "strasbourg-citybreak-001-2026",
@@ -50548,7 +50548,7 @@
       "transport_cost": 1496
     },
     "logic_feedback": "Romantic Franco-German fusion tour with Petite France canals, Alsace wines and cathedral views. Ideal for couples from Asia.",
-    "created_at": "2026-04-01T17:37:48.126749"
+    "created_at": "2026-04-02T19:26:35.533096"
   },
   {
     "tour_id": "strasbourg-citybreak-002-2026",
@@ -51106,7 +51106,7 @@
       "transport_cost": 320
     },
     "logic_feedback": "Family Alsace tour with canals, parks, zoo and short village trip. Short train/flight from Germany.",
-    "created_at": "2026-04-01T17:37:48.126858"
+    "created_at": "2026-04-02T19:26:35.533325"
   },
   {
     "tour_id": "strasbourg-citybreak-003-2026",
@@ -51390,7 +51390,7 @@
       "transport_cost": 1175
     },
     "logic_feedback": "Food & Alsace wine trail tour with Petite France, winstub and short wine route. Great for groups from US loving Franco-German cuisine.",
-    "created_at": "2026-04-01T17:37:48.126909"
+    "created_at": "2026-04-02T19:26:35.533473"
   },
   {
     "tour_id": "dijon-citybreak-001-2026",
@@ -51810,7 +51810,7 @@
       "transport_cost": 1555
     },
     "logic_feedback": "Romantic Burgundy tour with mustard, wine tasting and Beaune day trip. Perfect for couples from Asia loving gastronomy & history.",
-    "created_at": "2026-04-01T17:37:48.126989"
+    "created_at": "2026-04-02T19:26:35.533592"
   },
   {
     "tour_id": "dijon-citybreak-002-2026",
@@ -52340,7 +52340,7 @@
       "transport_cost": 380
     },
     "logic_feedback": "Family-friendly Burgundy tour with Owl Trail, mustard workshops and easy countryside. Short train from Germany.",
-    "created_at": "2026-04-01T17:37:48.127110"
+    "created_at": "2026-04-02T19:26:35.533722"
   },
   {
     "tour_id": "dijon-citybreak-003-2026",
@@ -52739,7 +52739,7 @@
       "transport_cost": 640
     },
     "logic_feedback": "Food trail tour with mustard, wine and Burgundy specialties. Affordable for groups from Southeast Asia.",
-    "created_at": "2026-04-01T17:37:48.127190"
+    "created_at": "2026-04-02T19:26:35.533846"
   },
   {
     "tour_id": "toulouse-citybreak-001-2026",
@@ -53159,7 +53159,7 @@
       "transport_cost": 1496
     },
     "logic_feedback": "Fusion aerospace & art tour with Cité de l'Espace, Airbus factory and Capitole romance. Perfect for couples from Asia loving technology & culture.",
-    "created_at": "2026-04-01T17:37:48.127269"
+    "created_at": "2026-04-02T19:26:35.533953"
   },
   {
     "tour_id": "toulouse-citybreak-002-2026",
@@ -53689,7 +53689,7 @@
       "transport_cost": 380
     },
     "logic_feedback": "Family aerospace adventure with Cité de l'Espace, Airbus tour and parks. Short flight from Germany.",
-    "created_at": "2026-04-01T17:37:48.127372"
+    "created_at": "2026-04-02T19:26:35.534060"
   },
   {
     "tour_id": "toulouse-citybreak-003-2026",
@@ -54088,7 +54088,7 @@
       "transport_cost": 574
     },
     "logic_feedback": "Art & aerospace explorer tour with Cité de l'Espace, Les Abattoirs and Capitole. Affordable for groups from Southeast Asia.",
-    "created_at": "2026-04-01T17:37:48.127445"
+    "created_at": "2026-04-02T19:26:35.534141"
   },
   {
     "tour_id": "lille-citybreak-001-2026",
@@ -54508,7 +54508,7 @@
       "transport_cost": 1366
     },
     "logic_feedback": "Romantic Flemish art tour with Vieux-Lille, Palais des Beaux-Arts and La Piscine. Ideal for couples from Asia seeking Franco-Belgian charm.",
-    "created_at": "2026-04-01T17:37:48.127527"
+    "created_at": "2026-04-02T19:26:35.534219"
   },
   {
     "tour_id": "lille-citybreak-002-2026",
@@ -55054,7 +55054,7 @@
       "transport_cost": 320
     },
     "logic_feedback": "Family cultural discovery with Grand Place, Palais des Beaux-Arts and parks. Convenient Eurostar from UK.",
-    "created_at": "2026-04-01T17:37:48.127633"
+    "created_at": "2026-04-02T19:26:35.534324"
   },
   {
     "tour_id": "lille-citybreak-003-2026",
@@ -55437,7 +55437,7 @@
       "transport_cost": 1073
     },
     "logic_feedback": "Contemporary art & tech explorer tour with Tripostal, Wazemmes and Palais des Beaux-Arts. Affordable for groups from Southeast Asia.",
-    "created_at": "2026-04-01T17:37:48.127704"
+    "created_at": "2026-04-02T19:26:35.534402"
   },
   {
     "tour_id": "nantes-citybreak-001-2026",
@@ -55857,7 +55857,7 @@
       "transport_cost": 1378
     },
     "logic_feedback": "Romantic Nantes tour with giant machines, contemporary art and Île de Nantes sunset. Ideal for couples from Asia loving surreal art & technology.",
-    "created_at": "2026-04-01T17:37:48.127783"
+    "created_at": "2026-04-02T19:26:35.534488"
   },
   {
     "tour_id": "nantes-citybreak-002-2026",
@@ -56403,7 +56403,7 @@
       "transport_cost": 380
     },
     "logic_feedback": "Family adventure with giant machines, rides and parks. Convenient from UK with Eurostar + train.",
-    "created_at": "2026-04-01T17:37:48.127890"
+    "created_at": "2026-04-02T19:26:35.534608"
   },
   {
     "tour_id": "nantes-citybreak-003-2026",
@@ -56786,7 +56786,7 @@
       "transport_cost": 1058
     },
     "logic_feedback": "Art-tech explorer tour with Les Machines workshop, contemporary galleries and Vieux Nantes. Affordable for groups from Southeast Asia.",
-    "created_at": "2026-04-01T17:37:48.127969"
+    "created_at": "2026-04-02T19:26:35.534693"
   },
   {
     "tour_id": "avignon-citybreak-001-2026",
@@ -57206,7 +57206,7 @@
       "transport_cost": 1665
     },
     "logic_feedback": "Romantic Avignon heritage tour with Palais des Papes, Pont d'Avignon and Châteauneuf-du-Pape wines. Perfect for couples from Asia seeking di sản & thiên nhiên Provence.",
-    "created_at": "2026-04-01T17:37:48.128057"
+    "created_at": "2026-04-02T19:26:35.534781"
   },
   {
     "tour_id": "avignon-citybreak-002-2026",
@@ -57742,7 +57742,7 @@
       "transport_cost": 380
     },
     "logic_feedback": "Family heritage & nature tour with Palais des Papes, Pont d'Avignon and Pont du Gard. Convenient from UK.",
-    "created_at": "2026-04-01T17:37:48.128162"
+    "created_at": "2026-04-02T19:26:35.534891"
   },
   {
     "tour_id": "avignon-citybreak-003-2026",
@@ -58125,7 +58125,7 @@
       "transport_cost": 1360
     },
     "logic_feedback": "Heritage & nature explorer tour with Palais des Papes, Pont du Gard and Provence landscapes. Great for groups from Southeast Asia.",
-    "created_at": "2026-04-01T17:37:48.128234"
+    "created_at": "2026-04-02T19:26:35.534963"
   },
   {
     "tour_id": "annecy-citybreak-001-2026",
@@ -58545,7 +58545,7 @@
       "transport_cost": 1438
     },
     "logic_feedback": "Romantic Annecy tour with lake cycling, giant machines, and alpine views. Ideal for couples from Asia seeking sustainable nature & romance.",
-    "created_at": "2026-04-01T17:37:48.128334"
+    "created_at": "2026-04-02T19:26:35.535044"
   },
   {
     "tour_id": "annecy-citybreak-003-2026",
@@ -58928,7 +58928,7 @@
       "transport_cost": 1336
     },
     "logic_feedback": "Nature & heritage explorer tour with lake activities, Mont Veyrier hike and Old Town. Great for groups from Southeast Asia.",
-    "created_at": "2026-04-01T17:37:48.128405"
+    "created_at": "2026-04-02T19:26:35.535114"
   },
   {
     "tour_id": "reims-citybreak-001-2026",
@@ -59326,7 +59326,7 @@
       "transport_cost": 1620
     },
     "logic_feedback": "Romantic Reims tour with world-famous cathedral, Champagne houses and vineyard sunset. Perfect for couples from Asia seeking heritage & luxury nature.",
-    "created_at": "2026-04-01T17:37:48.128485"
+    "created_at": "2026-04-02T19:26:35.535203"
   },
   {
     "tour_id": "bordeaux-citybreak-004-2026",
@@ -59708,7 +59708,7 @@
       "transport_cost": 1695
     },
     "logic_feedback": "Romantic Bordeaux tour with iconic square, UNESCO village Saint-Émilion, and Garonne sunset. Ideal for couples loving wine & heritage.",
-    "created_at": "2026-04-01T17:37:48.128558"
+    "created_at": "2026-04-02T19:26:35.535285"
   },
   {
     "tour_id": "lyon-citybreak-004-2026",
@@ -60088,7 +60088,7 @@
       "transport_cost": 1400
     },
     "logic_feedback": "Gastronomy & nature tour with UNESCO Vieux Lyon, Fourvière hill views and Parc de la Tête d'Or. Perfect for food & heritage lovers.",
-    "created_at": "2026-04-01T17:37:48.128643"
+    "created_at": "2026-04-02T19:26:35.535544"
   },
   {
     "tour_id": "strasbourg-citybreak-004-2026",
@@ -60484,7 +60484,7 @@
       "transport_cost": 1300
     },
     "logic_feedback": "Heritage & nature tour with Petite France canals, cathedral and Parc de l'Orangerie. Ideal for Franco-German culture lovers.",
-    "created_at": "2026-04-01T17:37:48.128869"
+    "created_at": "2026-04-02T19:26:35.535629"
   },
   {
     "tour_id": "toulouse-citybreak-004-2026",
@@ -60867,7 +60867,7 @@
       "transport_cost": 1416
     },
     "logic_feedback": "Aerospace & riverside tour with Cité de l'Espace, Airbus and Canal du Midi. Great for tech & heritage lovers.",
-    "created_at": "2026-04-01T17:37:48.128945"
+    "created_at": "2026-04-02T19:26:35.535703"
   },
   {
     "tour_id": "biarritz-citybreak-001-2026",
@@ -61249,7 +61249,7 @@
       "transport_cost": 1555
     },
     "logic_feedback": "Luxury Basque coast tour with surfing beaches, coastal paths and gourmet dining. Ideal for couples seeking sea & nature.",
-    "created_at": "2026-04-01T17:37:48.129019"
+    "created_at": "2026-04-02T19:26:35.535775"
   },
   {
     "tour_id": "grenoble-citybreak-001-2026",
@@ -61632,7 +61632,7 @@
       "transport_cost": 1614
     },
     "logic_feedback": "Alps nature & tech tour with Bastille cable car, Chartreuse hike and art museum. Great for outdoor & culture lovers.",
-    "created_at": "2026-04-01T17:37:48.129091"
+    "created_at": "2026-04-02T19:26:35.535863"
   },
   {
     "tour_id": "montpellier-citybreak-001-2026",
@@ -62014,7 +62014,7 @@
       "transport_cost": 1468
     },
     "logic_feedback": "Mediterranean sun & heritage tour with Place de la Comédie, Ecusson old town and beach. Great for relaxed culture & sea lovers.",
-    "created_at": "2026-04-01T17:37:48.129176"
+    "created_at": "2026-04-02T19:26:35.535945"
   },
   {
     "tour_id": "carcassonne-citybreak-001-2026",
@@ -62396,7 +62396,7 @@
       "transport_cost": 1660
     },
     "logic_feedback": "Medieval fortress & canal tour with Carcassonne Cité, Canal du Midi boat and countryside. Perfect for history & nature lovers.",
-    "created_at": "2026-04-01T17:37:48.129248"
+    "created_at": "2026-04-02T19:26:35.536022"
   },
   {
     "tour_id": "dijon-citybreak-004-2026",
@@ -62778,7 +62778,7 @@
       "transport_cost": 1640
     },
     "logic_feedback": "Burgundy heritage & nature tour with Palais des Ducs, vineyard walks and Les Halles market. Ideal for wine & history lovers.",
-    "created_at": "2026-04-01T17:37:48.129317"
+    "created_at": "2026-04-02T19:26:35.536093"
   },
   {
     "tour_id": "lille-citybreak-005-2026",
@@ -63161,7 +63161,7 @@
       "transport_cost": 1372
     },
     "logic_feedback": "Flemish heritage & nature tour with Grand Place, Palais des Beaux-Arts and Parc de la Citadelle. Great for art & relaxed culture.",
-    "created_at": "2026-04-01T17:37:48.129384"
+    "created_at": "2026-04-02T19:26:35.536191"
   },
   {
     "tour_id": "rouen-citybreak-001-2026",
@@ -63543,7 +63543,7 @@
       "transport_cost": 1540
     },
     "logic_feedback": "Normandy heritage & Seine nature tour with Cathédrale Notre-Dame, Rue du Gros-Horloge and riverside walk. Great for Impressionist & history lovers.",
-    "created_at": "2026-04-01T17:37:48.129451"
+    "created_at": "2026-04-02T19:26:35.536385"
   },
   {
     "tour_id": "bordeaux-citybreak-005-2026",
@@ -64070,7 +64070,7 @@
       "transport_cost": 1840
     },
     "logic_feedback": "Bordeaux wine & river nature tour with Place de la Bourse, Saint-Émilion, Médoc vineyards and Cité du Vin. Ideal for wine lovers.",
-    "created_at": "2026-04-01T17:37:48.129551"
+    "created_at": "2026-04-02T19:26:35.536636"
   },
   {
     "tour_id": "biarritz-citybreak-002-2026",
@@ -64453,7 +64453,7 @@
       "transport_cost": 1580
     },
     "logic_feedback": "Basque surf & coast nature tour with beaches, coastal paths and luxury dining. Great for sea & active travelers.",
-    "created_at": "2026-04-01T17:37:48.129619"
+    "created_at": "2026-04-02T19:26:35.536789"
   },
   {
     "tour_id": "lyon-annecy-combo-2026",
@@ -65079,7 +65079,7 @@
       "transport_cost": 2610
     },
     "logic_feedback": "Lyon gastronomy + Annecy lake nature combo tour with bouchon dining, Fourvière, lake promenade and Semnoz hike. Perfect for food & mountain lovers.",
-    "created_at": "2026-04-01T17:37:48.129734"
+    "created_at": "2026-04-02T19:26:35.537059"
   },
   {
     "tour_id": "nice-from-singapore-2026",
@@ -65461,7 +65461,7 @@
       "transport_cost": 1530
     },
     "logic_feedback": "Luxury Riviera tour from Singapore with Promenade des Anglais, Vieux Nice and Cimiez gardens. Ideal for beach & glamour lovers.",
-    "created_at": "2026-04-01T17:37:48.129806"
+    "created_at": "2026-04-02T19:26:35.537195"
   },
   {
     "tour_id": "strasbourg-from-dubai-2026",
@@ -65921,7 +65921,7 @@
       "transport_cost": 1692
     },
     "logic_feedback": "Winter Christmas market & Alsace heritage tour from Dubai with Strasbourg markets, Petite France and Cathédrale. Perfect for festive & snowy experience.",
-    "created_at": "2026-04-01T17:37:48.129886"
+    "created_at": "2026-04-02T19:26:35.537305"
   },
   {
     "tour_id": "annecy-from-sydney-2026",
@@ -66447,7 +66447,7 @@
       "transport_cost": 2610
     },
     "logic_feedback": "Winter Annecy lake & Alps tour from Sydney with snowy lake, old town canals and Semnoz snow activities. Perfect for winter nature lovers.",
-    "created_at": "2026-04-01T17:37:48.129981"
+    "created_at": "2026-04-02T19:26:35.537425"
   },
   {
     "tour_id": "paris-from-seoul-budget-2026",
@@ -66929,7 +66929,7 @@
       "transport_cost": 1958
     },
     "logic_feedback": "Budget Paris classic tour from Seoul with Eiffel, Louvre, Seine, Montmartre and Champs-Élysées. Ideal for first-time visitors on a budget.",
-    "created_at": "2026-04-01T17:37:48.130081"
+    "created_at": "2026-04-02T19:26:35.537517"
   },
   {
     "tour_id": "paris-from-london-ultra-luxury-2026",
@@ -67311,7 +67311,7 @@
       "transport_cost": 1190
     },
     "logic_feedback": "Ultra-luxury Paris tour from London with Ritz stay, Eiffel private dinner, Louvre private tour and Versailles. Perfect for high-end experience.",
-    "created_at": "2026-04-01T17:37:48.130154"
+    "created_at": "2026-04-02T19:26:35.537586"
   },
   {
     "tour_id": "paris-from-mumbai-budget-summer-2026",
@@ -67771,7 +67771,7 @@
       "transport_cost": 2344
     },
     "logic_feedback": "Budget summer Paris tour from Mumbai with Eiffel picnic, Louvre, Seine, Montmartre and Versailles gardens. Great for first-time visitors in summer.",
-    "created_at": "2026-04-01T17:37:48.130238"
+    "created_at": "2026-04-02T19:26:35.537673"
   },
   {
     "tour_id": "paris-from-toronto-festival-summer-2026",
@@ -68297,7 +68297,7 @@
       "transport_cost": 1425
     },
     "logic_feedback": "Bastille Day festival summer tour from Toronto with parade, fireworks cruise and Versailles fountains. Perfect for summer celebration.",
-    "created_at": "2026-04-01T17:37:48.130338"
+    "created_at": "2026-04-02T19:26:35.537776"
   },
   {
     "tour_id": "paris-from-berlin-christmas-2026",
@@ -68823,7 +68823,7 @@
       "transport_cost": 1351
     },
     "logic_feedback": "Christmas markets & winter Paris tour from Berlin with Notre-Dame market, Montmartre snow, Louvre winter and Seine heated cruise. Perfect for festive winter experience.",
-    "created_at": "2026-04-01T17:37:48.130433"
+    "created_at": "2026-04-02T19:26:35.537867"
   },
   {
     "tour_id": "paris-from-amsterdam-luxury-disney-2026",
@@ -69349,7 +69349,7 @@
       "transport_cost": 1020
     },
     "logic_feedback": "Ultra-luxury Paris + Disneyland combo tour from Amsterdam with Ritz stay, private Louvre & Orsay, Disneyland full day and luxury shopping. Perfect for family luxury experience.",
-    "created_at": "2026-04-01T17:37:48.130540"
+    "created_at": "2026-04-02T19:26:35.537963"
   },
   {
     "tour_id": "paris-from-mumbai-disneyland-2026",
@@ -69955,7 +69955,7 @@
       "transport_cost": 2232
     },
     "logic_feedback": "Family Disneyland Paris + Paris tour from Mumbai with full Disney parks, themed hotels, Eiffel & Champs-Élysées. Perfect for kids & Disney lovers.",
-    "created_at": "2026-04-01T17:37:48.130656"
+    "created_at": "2026-04-02T19:26:35.538097"
   },
   {
     "tour_id": "paris-from-hongkong-louvre-orsay-2026",
@@ -70481,7 +70481,7 @@
       "transport_cost": 1435
     },
     "logic_feedback": "Louvre & Orsay art intensive tour from Hong Kong with deep museum visits, Seine cruise and Saint-Germain shopping. Ideal for art lovers.",
-    "created_at": "2026-04-01T17:37:48.130755"
+    "created_at": "2026-04-02T19:26:35.538195"
   },
   {
     "tour_id": "paris-from-newyork-shopping-luxury-2026",
@@ -70863,7 +70863,7 @@
       "transport_cost": 780
     },
     "logic_feedback": "Luxury shopping & Seine cruise tour from New York with Avenue Montaigne, Galeries Lafayette, private yacht cruise and Michelin-star dining. Perfect for fashion & luxury lovers.",
-    "created_at": "2026-04-01T17:37:48.130823"
+    "created_at": "2026-04-02T19:26:35.538264"
   },
   {
     "tour_id": "disneyland-paris-from-mumbai-2026",
@@ -71391,7 +71391,7 @@
       "transport_cost": 1265
     },
     "logic_feedback": "Disneyland Paris family tour from Mumbai with full parks, themed hotels, Eiffel and Champs-Élysées. Perfect for kids & Disney lovers.",
-    "created_at": "2026-04-01T17:37:48.130919"
+    "created_at": "2026-04-02T19:26:35.538362"
   },
   {
     "tour_id": "paris-from-toronto-louvre-orsay-2026",
@@ -71917,7 +71917,7 @@
       "transport_cost": 1435
     },
     "logic_feedback": "Louvre & Orsay art intensive tour from Toronto with deep museum visits, Seine cruise and Saint-Germain shopping. Ideal for art lovers.",
-    "created_at": "2026-04-01T17:37:48.131016"
+    "created_at": "2026-04-02T19:26:35.538464"
   },
   {
     "tour_id": "paris-from-hongkong-shopping-luxury-2026",
@@ -72299,7 +72299,7 @@
       "transport_cost": 780
     },
     "logic_feedback": "Luxury shopping & Seine cruise tour from Hong Kong with Avenue Montaigne, Galeries Lafayette, private yacht cruise and Michelin-star dining. Perfect for fashion & luxury lovers.",
-    "created_at": "2026-04-01T17:37:48.131083"
+    "created_at": "2026-04-02T19:26:35.538539"
   },
   {
     "tour_id": "paris-from-bangkok-seine-cruise-2026",
@@ -72681,7 +72681,7 @@
       "transport_cost": 1437
     },
     "logic_feedback": "Romantic Seine cruise & Eiffel tour from Bangkok with private cruise, Eiffel dinner and Notre-Dame walk. Perfect for couples.",
-    "created_at": "2026-04-01T17:37:48.131153"
+    "created_at": "2026-04-02T19:26:35.538613"
   },
   {
     "tour_id": "paris-from-seoul-mont-saint-michel-2026",
@@ -73063,7 +73063,7 @@
       "transport_cost": 1440
     },
     "logic_feedback": "Paris + Mont Saint-Michel day trip tour from Seoul with abbey visit, tidal island and Louvre final visit. Perfect for heritage day trip lovers.",
-    "created_at": "2026-04-01T17:37:48.131221"
+    "created_at": "2026-04-02T19:26:35.538681"
   },
   {
     "tour_id": "paris-from-dubai-fashion-week-2026",
@@ -73623,7 +73623,7 @@
       "transport_cost": 240
     },
     "logic_feedback": "Paris Fashion Week luxury tour from Dubai with front-row shows, backstage access, Avenue Montaigne shopping and Michelin-star dining. Perfect for fashion enthusiasts.",
-    "created_at": "2026-04-01T17:37:48.131321"
+    "created_at": "2026-04-02T19:26:35.538782"
   },
   {
     "tour_id": "disneyland-paris-from-dubai-2026",
@@ -74151,7 +74151,7 @@
       "transport_cost": 1265
     },
     "logic_feedback": "Disneyland Paris winter family tour from Dubai with Christmas decorations, full parks, themed hotels. Perfect for festive Disney experience.",
-    "created_at": "2026-04-01T17:37:48.131417"
+    "created_at": "2026-04-02T19:26:35.538880"
   },
   {
     "tour_id": "mont-saint-michel-from-toronto-2026",
@@ -74533,7 +74533,7 @@
       "transport_cost": 1464
     },
     "logic_feedback": "Mont Saint-Michel day trip from Paris tour for Toronto travelers with abbey visit, tidal views and Paris Seine walk. Perfect for history & nature lovers.",
-    "created_at": "2026-04-01T17:37:48.131484"
+    "created_at": "2026-04-02T19:26:35.538952"
   },
   {
     "tour_id": "disney-paris-lux-006",
@@ -74962,7 +74962,7 @@
       "transport_cost": 450
     },
     "logic_feedback": "Ultra-luxury design with VIP access and private services for immersive Disney magic, perfect for high-end family celebration.",
-    "created_at": "2026-04-01T17:37:48.131561"
+    "created_at": "2026-04-02T19:26:35.539029"
   },
   {
     "tour_id": "paris-shop-budget-007",
@@ -75243,7 +75243,7 @@
       "transport_cost": 48
     },
     "logic_feedback": "Budget-friendly design maximizing free views and sales hunting in luxury areas with efficient Metro for cost savings.",
-    "created_at": "2026-04-01T17:37:48.131612"
+    "created_at": "2026-04-02T19:26:35.539090"
   },
   {
     "tour_id": "mont-saint-michel-winter-008",
@@ -75809,7 +75809,7 @@
       "transport_cost": 242
     },
     "logic_feedback": "Winter Giáng sinh theme with Mont Saint-Michel as centerpiece, combined with Paris holiday markets for festive atmosphere.",
-    "created_at": "2026-04-01T17:37:48.131838"
+    "created_at": "2026-04-02T19:26:35.539344"
   },
   {
     "tour_id": "disneyland-paris-from-bangkok-2026",
@@ -76337,7 +76337,7 @@
       "transport_cost": 1265
     },
     "logic_feedback": "Disneyland Paris summer family tour from Bangkok with full parks, summer parade, themed hotels. Perfect for festive summer Disney experience.",
-    "created_at": "2026-04-01T17:37:48.131935"
+    "created_at": "2026-04-02T19:26:35.539447"
   },
   {
     "tour_id": "mont-saint-michel-from-seoul-2026",
@@ -76719,7 +76719,7 @@
       "transport_cost": 1464
     },
     "logic_feedback": "Mont Saint-Michel day trip + Paris short tour from Seoul with abbey visit, tide views and Seine walk. Perfect for history & nature day trip.",
-    "created_at": "2026-04-01T17:37:48.132003"
+    "created_at": "2026-04-02T19:26:35.539512"
   },
   {
     "tour_id": "paris-fashion-week-from-sydney-2026",
@@ -77345,7 +77345,7 @@
       "transport_cost": 1780
     },
     "logic_feedback": "Paris Fashion Week luxury tour from Sydney with runway shows, backstage access, Avenue Montaigne shopping and Michelin-star dining. Perfect for fashion enthusiasts.",
-    "created_at": "2026-04-01T17:37:48.132114"
+    "created_at": "2026-04-02T19:26:35.539623"
   },
   {
     "tour_id": "louvre-orsay-winter-009",
@@ -77732,7 +77732,7 @@
       "transport_cost": 404
     },
     "logic_feedback": "Winter-focused art immersion with fewer crowds, emphasizing indoor museums and warm meals for seasonal comfort.",
-    "created_at": "2026-04-01T17:37:48.132183"
+    "created_at": "2026-04-02T19:26:35.539694"
   },
   {
     "tour_id": "disneyland-paris-from-sydney-2026",
@@ -78282,7 +78282,7 @@
       "transport_cost": 2260
     },
     "logic_feedback": "Disneyland Paris Giáng sinh tour from Sydney with full parks, Christmas parade, themed hotels and winter festive atmosphere. Ideal for family holiday experience.",
-    "created_at": "2026-04-01T17:37:48.132290"
+    "created_at": "2026-04-02T19:26:35.539803"
   },
   {
     "tour_id": "paris-fashion-week-from-berlin-2026",
@@ -78686,7 +78686,7 @@
       "transport_cost": 1010
     },
     "logic_feedback": "Paris Fashion Week ultra-luxury VIP tour from Berlin with multiple runway shows, backstage access, Avenue Montaigne shopping and Michelin-star dining. Perfect for fashion insiders.",
-    "created_at": "2026-04-01T17:37:48.132365"
+    "created_at": "2026-04-02T19:26:35.539890"
   },
   {
     "tour_id": "seine-cruise-festival-010",
@@ -79282,7 +79282,7 @@
       "transport_cost": 54
     },
     "logic_feedback": "Festival-centric design with multiple Seine cruises, culminating in Bastille Day fireworks for celebratory vibe.",
-    "created_at": "2026-04-01T17:37:48.132484"
+    "created_at": "2026-04-02T19:26:35.540001"
   },
   {
     "tour_id": "fashion-week-ultra-011",
@@ -79558,7 +79558,7 @@
       "transport_cost": 1050
     },
     "logic_feedback": "Ultra-luxury focus on Paris Fashion Week with VIP access and private services for elite experience.",
-    "created_at": "2026-04-01T17:37:48.132538"
+    "created_at": "2026-04-02T19:26:35.540051"
   },
   {
     "tour_id": "barcelona-sagrada-global-001",
@@ -80068,7 +80068,7 @@
       "transport_cost": 750
     },
     "logic_feedback": "Barcelona cultural icon tour for global travelers: complete Sagrada Família towers experience, Gaudí architecture, group-friendly activities.",
-    "created_at": "2026-04-01T17:37:48.132632"
+    "created_at": "2026-04-02T19:26:35.540161"
   },
   {
     "tour_id": "madrid-prado-global-002",
@@ -80578,7 +80578,7 @@
       "transport_cost": 780
     },
     "logic_feedback": "Madrid art & royal tour for global travelers: Prado masterpieces, Royal Palace, green Metropolitan Forest project - cultural heart of Spain.",
-    "created_at": "2026-04-01T17:37:48.132724"
+    "created_at": "2026-04-02T19:26:35.540254"
   },
   {
     "tour_id": "seville-flamenco-global-003",
@@ -81088,7 +81088,7 @@
       "transport_cost": 800
     },
     "logic_feedback": "Seville Andalusian heritage tour for global travelers: Alcázar palace, flamenco show, Plaza de España - soul of southern Spain.",
-    "created_at": "2026-04-01T17:37:48.132815"
+    "created_at": "2026-04-02T19:26:35.540350"
   },
   {
     "tour_id": "granada-alhambra-global-004",
@@ -81598,7 +81598,7 @@
       "transport_cost": 820
     },
     "logic_feedback": "Granada Moorish heritage tour for global travelers: Alhambra palaces, Generalife gardens, Albaicín views - Islamic-Christian fusion masterpiece.",
-    "created_at": "2026-04-01T17:37:48.132910"
+    "created_at": "2026-04-02T19:26:35.540445"
   },
   {
     "tour_id": "malaga-picasso-global-005",
@@ -82108,7 +82108,7 @@
       "transport_cost": 660
     },
     "logic_feedback": "Málaga Picasso & beach tour for global travelers: Picasso museums, Alcazaba fortress, Costa del Sol relaxation - art meets Mediterranean sun.",
-    "created_at": "2026-04-01T17:37:48.133004"
+    "created_at": "2026-04-02T19:26:35.540554"
   },
   {
     "tour_id": "palma-mallorca-global-006",
@@ -82618,7 +82618,7 @@
       "transport_cost": 760
     },
     "logic_feedback": "Palma de Mallorca luxury beach & culture tour for global travelers: Gothic cathedral, pristine beaches, Valldemossa village - Balearic Islands gem.",
-    "created_at": "2026-04-01T17:37:48.133094"
+    "created_at": "2026-04-02T19:26:35.540643"
   },
   {
     "tour_id": "ibiza-party-global-007",
@@ -83130,7 +83130,7 @@
       "transport_cost": 890
     },
     "logic_feedback": "Ibiza party & beach luxury tour for global travelers: world-famous clubs, pristine beaches, Dalt Vila historic town - ultimate Balearic nightlife escape.",
-    "created_at": "2026-04-01T17:37:48.133184"
+    "created_at": "2026-04-02T19:26:35.540734"
   },
   {
     "tour_id": "valencia-paella-global-008",
@@ -83640,7 +83640,7 @@
       "transport_cost": 760
     },
     "logic_feedback": "Valencia arts & paella origin tour for global travelers: futuristic City of Arts, authentic paella experience, historic center - Mediterranean creativity hub.",
-    "created_at": "2026-04-01T17:37:48.133276"
+    "created_at": "2026-04-02T19:26:35.540827"
   },
   {
     "tour_id": "cordoba-mezquita-global-006",
@@ -84150,7 +84150,7 @@
       "transport_cost": 630
     },
     "logic_feedback": "Córdoba UNESCO heritage tour for global travelers: Mezquita-Cathedral, Jewish Quarter, patios, Medina Azahara - most UNESCO sites in one city.",
-    "created_at": "2026-04-01T17:37:48.133377"
+    "created_at": "2026-04-02T19:26:35.540964"
   },
   {
     "tour_id": "santiago-camino-global-007",
@@ -84660,7 +84660,7 @@
       "transport_cost": 740
     },
     "logic_feedback": "Santiago de Compostela pilgrimage tour for global travelers: Cathedral Pilgrim Mass, Botafumeiro, Camino spirit - spiritual heart of Galicia.",
-    "created_at": "2026-04-01T17:37:48.133468"
+    "created_at": "2026-04-02T19:26:35.541055"
   },
   {
     "tour_id": "palma-mallorca-global-008",
@@ -85170,7 +85170,7 @@
       "transport_cost": 780
     },
     "logic_feedback": "Palma de Mallorca luxury beach & culture tour for global travelers: Gothic cathedral, Bellver Castle, pristine Es Trenc beach, sustainable island escape.",
-    "created_at": "2026-04-01T17:37:48.133556"
+    "created_at": "2026-04-02T19:26:35.541150"
   },
   {
     "tour_id": "ibiza-party-global-009",
@@ -85660,7 +85660,7 @@
       "transport_cost": 810
     },
     "logic_feedback": "Ibiza party & beach paradise tour for global travelers: Ushuaïa clubbing, Formentera day trip, Dalt Vila UNESCO site - ultimate electronic music escape.",
-    "created_at": "2026-04-01T17:37:48.133644"
+    "created_at": "2026-04-02T19:26:35.541244"
   },
   {
     "tour_id": "valencia-ciudad-arts-global-010",
@@ -86170,7 +86170,7 @@
       "transport_cost": 760
     },
     "logic_feedback": "Valencia futuristic & gastronomic tour for global travelers: City of Arts & Sciences, authentic paella, Turia Gardens - Mediterranean modern city.",
-    "created_at": "2026-04-01T17:37:48.133734"
+    "created_at": "2026-04-02T19:26:35.541345"
   },
   {
     "tour_id": "san-sebastian-pintxos-global-011",
@@ -86680,7 +86680,7 @@
       "transport_cost": 820
     },
     "logic_feedback": "San Sebastián gastronomic paradise tour for global travelers: world's highest Michelin density, La Concha beach, pintxos crawl - Basque culinary capital.",
-    "created_at": "2026-04-01T17:37:48.133828"
+    "created_at": "2026-04-02T19:26:35.541444"
   },
   {
     "tour_id": "bilbao-guggenheim-global-012",
@@ -87190,7 +87190,7 @@
       "transport_cost": 760
     },
     "logic_feedback": "Bilbao Guggenheim & Basque revival tour for global travelers: titanium museum, pintxos culture, industrial-to-cultural transformation - modern Basque Country icon.",
-    "created_at": "2026-04-01T17:37:48.133933"
+    "created_at": "2026-04-02T19:26:35.541540"
   },
   {
     "tour_id": "santiago-camino-global-013",
@@ -87700,7 +87700,7 @@
       "transport_cost": 720
     },
     "logic_feedback": "Spiritual pilgrimage experience in Santiago de Compostela for global travelers: Cathedral Pilgrim Mass, Botafumeiro, Camino atmosphere - end of the famous Way of St. James.",
-    "created_at": "2026-04-01T17:37:48.134095"
+    "created_at": "2026-04-02T19:26:35.541636"
   },
   {
     "tour_id": "cordoba-mezquita-global-014",
@@ -88210,7 +88210,7 @@
       "transport_cost": 680
     },
     "logic_feedback": "Córdoba multi-cultural heritage tour for global travelers: Mezquita-Cathedral (mosque turned cathedral), Jewish Quarter, patios, Medina Azahara - most UNESCO sites per square km in the world.",
-    "created_at": "2026-04-01T17:37:48.134462"
+    "created_at": "2026-04-02T19:26:35.541731"
   },
   {
     "tour_id": "granada-alhambra-global-015",
@@ -88720,7 +88720,7 @@
       "transport_cost": 800
     },
     "logic_feedback": "Granada Nasrid masterpiece tour for global travelers: Alhambra palaces, Generalife gardens, Albaicín viewpoint - pinnacle of Moorish architecture in Europe.",
-    "created_at": "2026-04-01T17:37:48.134673"
+    "created_at": "2026-04-02T19:26:35.541851"
   },
   {
     "tour_id": "malaga-picasso-global-016",
@@ -89230,7 +89230,7 @@
       "transport_cost": 700
     },
     "logic_feedback": "Málaga Picasso & Costa del Sol tour for global travelers: Picasso museums, Alcazaba fortress, beach relaxation - sunny Andalusian gateway.",
-    "created_at": "2026-04-01T17:37:48.134880"
+    "created_at": "2026-04-02T19:26:35.541957"
   },
   {
     "tour_id": "sevilla-alcazar-global-017",
@@ -89740,7 +89740,7 @@
       "transport_cost": 800
     },
     "logic_feedback": "Seville flamenco & royal palace tour for global travelers: Alcázar Mudéjar masterpiece, Cathedral, Plaza de España, authentic flamenco - heart of Andalusia.",
-    "created_at": "2026-04-01T17:37:48.135084"
+    "created_at": "2026-04-02T19:26:35.542053"
   },
   {
     "tour_id": "santiago-camino-global-019",
@@ -90250,7 +90250,7 @@
       "transport_cost": 740
     },
     "logic_feedback": "Santiago de Compostela spiritual journey for global travelers: Pilgrim Mass, Botafumeiro, Camino emotion - end of the famous Way of St. James.",
-    "created_at": "2026-04-01T17:37:48.135278"
+    "created_at": "2026-04-02T19:26:35.542152"
   },
   {
     "tour_id": "bilbao-guggenheim-global-019",
@@ -90760,7 +90760,7 @@
       "transport_cost": 780
     },
     "logic_feedback": "Bilbao Guggenheim & Basque culture tour for global travelers: titanium architecture, world-class art, pintxos gastronomy - symbol of modern Basque revival.",
-    "created_at": "2026-04-01T17:37:48.135532"
+    "created_at": "2026-04-02T19:26:35.542399"
   },
   {
     "tour_id": "san-sebastian-pintxos-global-020",
@@ -91270,7 +91270,7 @@
       "transport_cost": 820
     },
     "logic_feedback": "San Sebastián gastronomic paradise tour for global travelers: world's highest Michelin density per capita, La Concha beach, pintxos crawl - Basque Country's culinary jewel.",
-    "created_at": "2026-04-01T17:37:48.136016"
+    "created_at": "2026-04-02T19:26:35.542495"
   },
   {
     "tour_id": "valencia-arts-global-021",
@@ -91780,7 +91780,7 @@
       "transport_cost": 780
     },
     "logic_feedback": "Valencia futuristic arts & paella tour for global travelers: City of Arts & Sciences, authentic paella, Turia Gardens - Mediterranean innovation & flavor.",
-    "created_at": "2026-04-01T17:37:48.136120"
+    "created_at": "2026-04-02T19:26:35.542592"
   },
   {
     "tour_id": "ibiza-party-global-022",
@@ -92270,7 +92270,7 @@
       "transport_cost": 890
     },
     "logic_feedback": "Ibiza ultimate party & beach tour for global travelers: Ushuaïa clubbing, Formentera paradise, Dalt Vila UNESCO - world's electronic music capital.",
-    "created_at": "2026-04-01T17:37:48.136248"
+    "created_at": "2026-04-02T19:26:35.542697"
   },
   {
     "tour_id": "valencia-ciudad-arts-global-021",
@@ -92780,7 +92780,7 @@
       "transport_cost": 760
     },
     "logic_feedback": "Valencia futuristic & gastronomic escape for global travelers: City of Arts & Sciences, authentic paella, Turia Gardens - Mediterranean innovation & food capital.",
-    "created_at": "2026-04-01T17:37:48.136352"
+    "created_at": "2026-04-02T19:26:35.542799"
   },
   {
     "tour_id": "ibiza-party-beach-global-022",
@@ -93270,7 +93270,7 @@
       "transport_cost": 900
     },
     "logic_feedback": "Ibiza ultimate party & beach escape for global travelers: Ushuaïa clubbing, Formentera paradise beaches, Dalt Vila historic charm - world capital of electronic music.",
-    "created_at": "2026-04-01T17:37:48.136476"
+    "created_at": "2026-04-02T19:26:35.542902"
   },
   {
     "tour_id": "san-sebastian-pintxos-global-023",
@@ -93780,7 +93780,7 @@
       "transport_cost": 900
     },
     "logic_feedback": "San Sebastián gourmet & scenic luxury tour for global travelers: highest Michelin density in the world, La Concha bay, pintxos culture - culinary capital of the Basque Country.",
-    "created_at": "2026-04-01T17:37:48.136570"
+    "created_at": "2026-04-02T19:26:35.543007"
   },
   {
     "tour_id": "pamplona-running-bulls-global-024",
@@ -94290,7 +94290,7 @@
       "transport_cost": 740
     },
     "logic_feedback": "Pamplona San Fermín & Running of the Bulls tour for global travelers: world-famous encierro, fiesta atmosphere, historic old town - adrenaline and tradition.",
-    "created_at": "2026-04-01T17:37:48.136668"
+    "created_at": "2026-04-02T19:26:35.543109"
   },
   {
     "tour_id": "pamplona-san-fermin-global-025",
@@ -94800,7 +94800,7 @@
       "transport_cost": 740
     },
     "logic_feedback": "Pamplona adrenaline & tradition tour for global travelers: iconic Running of the Bulls, San Fermín fiesta, historic center - one of Europe's most famous festivals.",
-    "created_at": "2026-04-01T17:37:48.136761"
+    "created_at": "2026-04-02T19:26:35.543204"
   },
   {
     "tour_id": "tenerife-volcano-teide-global-026",
@@ -95310,7 +95310,7 @@
       "transport_cost": 840
     },
     "logic_feedback": "Tenerife volcanic adventure & subtropical paradise tour for global travelers: Teide National Park (Spain's highest peak), black sand beaches, Loro Parque - Canary Islands' most diverse island.",
-    "created_at": "2026-04-01T17:37:48.136860"
+    "created_at": "2026-04-02T19:26:35.543308"
   },
   {
     "tour_id": "tenerife-volcano-teide-global-027",
@@ -95820,7 +95820,7 @@
       "transport_cost": 840
     },
     "logic_feedback": "Tenerife volcanic & subtropical adventure tour for global travelers: Spain's highest peak Teide, black sand beaches, Loro Parque - unique Canary Islands experience.",
-    "created_at": "2026-04-01T17:37:48.136959"
+    "created_at": "2026-04-02T19:26:35.543414"
   },
   {
     "tour_id": "gran-canaria-dunes-global-028",
@@ -96330,7 +96330,7 @@
       "transport_cost": 1000
     },
     "logic_feedback": "Gran Canaria diverse landscapes tour for global travelers: Sahara-like Maspalomas dunes, volcanic Roque Nublo, Las Palmas historic district - mini-continent island.",
-    "created_at": "2026-04-01T17:37:48.137053"
+    "created_at": "2026-04-02T19:26:35.543523"
   },
   {
     "tour_id": "mallorca-tramuntana-global-029",
@@ -96840,7 +96840,7 @@
       "transport_cost": 1000
     },
     "logic_feedback": "Mallorca Tramuntana UNESCO mountains tour for global travelers: dramatic coastal roads, charming villages (Valldemossa, Deià), Sóller valley - UNESCO-listed natural & cultural landscape.",
-    "created_at": "2026-04-01T17:37:48.137180"
+    "created_at": "2026-04-02T19:26:35.543618"
   },
   {
     "tour_id": "alicante-costa-blanca-global-030",
@@ -97350,7 +97350,7 @@
       "transport_cost": 800
     },
     "logic_feedback": "Alicante Costa Blanca sunny escape tour for global travelers: Santa Bárbara Castle views, colorful Villajoyosa, white Altea village - classic Mediterranean coast.",
-    "created_at": "2026-04-01T17:37:48.137292"
+    "created_at": "2026-04-02T19:26:35.543721"
   },
   {
     "tour_id": "cadiz-tavira-global-031",
@@ -97860,7 +97860,7 @@
       "transport_cost": 800
     },
     "logic_feedback": "Cádiz ancient Phoenician city tour for global travelers: oldest continuously inhabited city in Western Europe, Atlantic beaches, carnival culture - Andalusian coastal charm.",
-    "created_at": "2026-04-01T17:37:48.137430"
+    "created_at": "2026-04-02T19:26:35.543823"
   },
   {
     "tour_id": "marbella-costa-del-sol-global-032",
@@ -98370,7 +98370,7 @@
       "transport_cost": 830
     },
     "logic_feedback": "Marbella Costa del Sol luxury beach tour for global travelers: Puerto Banús yachts, Old Town charm, beach clubs - glamorous Andalusian coast.",
-    "created_at": "2026-04-01T17:37:48.137562"
+    "created_at": "2026-04-02T19:26:35.543936"
   },
   {
     "tour_id": "toledo-three-cultures-global-032",
@@ -98880,7 +98880,7 @@
       "transport_cost": 800
     },
     "logic_feedback": "Toledo Three Cultures heritage tour for global travelers: Jewish, Christian, Muslim co-existence, El Greco, medieval city - UNESCO World Heritage.",
-    "created_at": "2026-04-01T17:37:48.137690"
+    "created_at": "2026-04-02T19:26:35.544033"
   },
   {
     "tour_id": "salamanca-university-global-033",
@@ -99390,7 +99390,7 @@
       "transport_cost": 780
     },
     "logic_feedback": "Salamanca university & Renaissance tour for global travelers: oldest university in Spain, Plaza Mayor, cathedrals - UNESCO World Heritage city of learning.",
-    "created_at": "2026-04-01T17:37:48.137814"
+    "created_at": "2026-04-02T19:26:35.544122"
   },
   {
     "tour_id": "marbella-glamour-global-033",
@@ -99900,7 +99900,7 @@
       "transport_cost": 900
     },
     "logic_feedback": "Marbella ultimate luxury & glamour tour for global travelers: Puerto Banús superyachts, Golden Mile beach clubs, historic Old Town - Costa del Sol's most exclusive destination.",
-    "created_at": "2026-04-01T17:37:48.137901"
+    "created_at": "2026-04-02T19:26:35.544212"
   },
   {
     "tour_id": "ronda-pueblos-blancos-global-034",
@@ -100410,7 +100410,7 @@
       "transport_cost": 840
     },
     "logic_feedback": "Ronda dramatic gorge & white villages tour for global travelers: Puente Nuevo bridge, oldest bullring, Setenil cave houses - Andalusian mountain magic.",
-    "created_at": "2026-04-01T17:37:48.137989"
+    "created_at": "2026-04-02T19:26:35.544309"
   },
   {
     "tour_id": "toledo-medieval-global-036",
@@ -100920,7 +100920,7 @@
       "transport_cost": 800
     },
     "logic_feedback": "Toledo 'City of Three Cultures' tour for global travelers: coexistence of Christian, Jewish & Muslim heritage, El Greco paintings, mazapán tradition - UNESCO World Heritage Site.",
-    "created_at": "2026-04-01T17:37:48.138082"
+    "created_at": "2026-04-02T19:26:35.544407"
   },
   {
     "tour_id": "segovia-aqueduct-global-037",
@@ -101430,7 +101430,7 @@
       "transport_cost": 840
     },
     "logic_feedback": "Segovia fairy-tale & Roman engineering tour for global travelers: perfectly preserved Roman aqueduct, Disney-inspired Alcázar, cochinillo asado - UNESCO World Heritage Site.",
-    "created_at": "2026-04-01T17:37:48.138201"
+    "created_at": "2026-04-02T19:26:35.544497"
   },
   {
     "tour_id": "avila-walls-global-038",
@@ -101940,7 +101940,7 @@
       "transport_cost": 800
     },
     "logic_feedback": "Ávila walled medieval city tour for global travelers: best-preserved city walls in Europe, Saint Teresa mysticism, Romanesque-Gothic cathedral - UNESCO World Heritage Site.",
-    "created_at": "2026-04-01T17:37:48.138334"
+    "created_at": "2026-04-02T19:26:35.544591"
   },
   {
     "tour_id": "salamanca-university-global-040",
@@ -102450,7 +102450,7 @@
       "transport_cost": 800
     },
     "logic_feedback": "Salamanca golden sandstone university city tour for global travelers: oldest university in Spain, stunning Plaza Mayor, frog-hunting tradition - UNESCO World Heritage Site.",
-    "created_at": "2026-04-01T17:37:48.138418"
+    "created_at": "2026-04-02T19:26:35.544688"
   },
   {
     "tour_id": "zaragoza-basilica-global-041",
@@ -102960,7 +102960,7 @@
       "transport_cost": 800
     },
     "logic_feedback": "Zaragoza Basilica del Pilar & Moorish palace tour for global travelers: one of Spain's most important Marian shrines, Aljafería Mudéjar masterpiece, Roman theatre - hidden gem of Aragón.",
-    "created_at": "2026-04-01T17:37:48.138506"
+    "created_at": "2026-04-02T19:26:35.544784"
   },
   {
     "tour_id": "cordoba-mezquita-global-044",
@@ -103470,7 +103470,7 @@
       "transport_cost": 800
     },
     "logic_feedback": "Córdoba Mezquita-Cathedral & Caliphate heritage tour for global travelers: iconic mosque-cathedral, Jewish quarter patios, Medina Azahara ruins - UNESCO World Heritage Site.",
-    "created_at": "2026-04-01T17:37:48.138597"
+    "created_at": "2026-04-02T19:26:35.544892"
   },
   {
     "tour_id": "granada-alhambra-global-045",
@@ -103980,7 +103980,7 @@
       "transport_cost": 840
     },
     "logic_feedback": "Granada Alhambra & Moorish heritage tour for global travelers: world-famous Nasrid palaces, Albaicín quarter, flamenco in Sacromonte - UNESCO World Heritage Site.",
-    "created_at": "2026-04-01T17:37:48.138695"
+    "created_at": "2026-04-02T19:26:35.544991"
   },
   {
     "tour_id": "santiago-compostela-pilgrimage-global-048",
@@ -104490,7 +104490,7 @@
       "transport_cost": 800
     },
     "logic_feedback": "Santiago de Compostela spiritual pilgrimage tour for global travelers: Pilgrim Mass, Botafumeiro, Camino emotion, Galician seafood - end of the famous Way of St. James.",
-    "created_at": "2026-04-01T17:37:48.138787"
+    "created_at": "2026-04-02T19:26:35.545092"
   },
   {
     "tour_id": "bilbao-guggenheim-art-global-049",
@@ -105000,7 +105000,7 @@
       "transport_cost": 900
     },
     "logic_feedback": "Bilbao Guggenheim & Basque modern revival tour for global travelers: iconic titanium architecture, world-class art, pintxos gastronomy - symbol of contemporary Spain.",
-    "created_at": "2026-04-01T17:37:48.138876"
+    "created_at": "2026-04-02T19:26:35.545185"
   },
   {
     "tour_id": "picos-de-europa-nature-global-050",
@@ -105510,7 +105510,7 @@
       "transport_cost": 840
     },
     "logic_feedback": "Picos de Europa rugged mountain escape tour for global travelers: glacial lakes, cable car panoramas, medieval villages, Asturian cuisine - Spain's most dramatic national park.",
-    "created_at": "2026-04-01T17:37:48.138965"
+    "created_at": "2026-04-02T19:26:35.545414"
   },
   {
     "tour_id": "rioja-wine-route-global-051",
@@ -106020,7 +106020,7 @@
       "transport_cost": 900
     },
     "logic_feedback": "La Rioja wine route tour for global travelers: world-famous Tempranillo vineyards, modern & historic bodegas, pintxos in Logroño - Spain's premier wine region.",
-    "created_at": "2026-04-01T17:37:48.139201"
+    "created_at": "2026-04-02T19:26:35.545517"
   },
   {
     "tour_id": "valencia-city-of-arts-global-052",
@@ -106530,7 +106530,7 @@
       "transport_cost": 800
     },
     "logic_feedback": "Valencia futuristic & paella origin tour for global travelers: City of Arts & Sciences, Oceanogràfic, authentic Valencian paella - Mediterranean modern gem.",
-    "created_at": "2026-04-01T17:37:48.139295"
+    "created_at": "2026-04-02T19:26:35.545613"
   },
   {
     "tour_id": "ibiza-party-island-global-053",
@@ -107040,7 +107040,7 @@
       "transport_cost": 840
     },
     "logic_feedback": "Ibiza White Island glamour tour for global travelers: stunning beaches, iconic beach clubs, Dalt Vila historic charm - Mediterranean party & relaxation paradise.",
-    "created_at": "2026-04-01T17:37:48.139390"
+    "created_at": "2026-04-02T19:26:35.545707"
   },
   {
     "tour_id": "seville-flamenco-andalusia-global-056",
@@ -107550,7 +107550,7 @@
       "transport_cost": 840
     },
     "logic_feedback": "Seville flamenco & Moorish heritage tour for global travelers: Real Alcázar gardens, world's largest Gothic cathedral, authentic flamenco tablao - heart of Andalusia.",
-    "created_at": "2026-04-01T17:37:48.139477"
+    "created_at": "2026-04-02T19:26:35.545802"
   },
   {
     "tour_id": "malaga-picasso-coast-global-057",
@@ -108060,7 +108060,7 @@
       "transport_cost": 800
     },
     "logic_feedback": "Málaga Picasso & sunny Costa del Sol tour for global travelers: birthplace of Picasso, Alcazaba fortress, urban beach & chiringuitos - vibrant Andalusian coastal city.",
-    "created_at": "2026-04-01T17:37:48.139878"
+    "created_at": "2026-04-02T19:26:35.545917"
   },
   {
     "tour_id": "santiago-compostela-pilgrimage-global-056",
@@ -108570,7 +108570,7 @@
       "transport_cost": 800
     },
     "logic_feedback": "Santiago de Compostela spiritual pilgrimage tour for global travelers: Pilgrim Mass, Botafumeiro, Camino emotion, Galician seafood - end of the famous Way of St. James.",
-    "created_at": "2026-04-01T17:37:48.139972"
+    "created_at": "2026-04-02T19:26:35.546014"
   },
   {
     "tour_id": "bilbao-guggenheim-art-global-057",
@@ -109080,7 +109080,7 @@
       "transport_cost": 900
     },
     "logic_feedback": "Bilbao Guggenheim & Basque modern revival tour for global travelers: iconic titanium architecture, world-class art, pintxos gastronomy - symbol of contemporary Spain.",
-    "created_at": "2026-04-01T17:37:48.140060"
+    "created_at": "2026-04-02T19:26:35.546114"
   },
   {
     "tour_id": "barcelona-gaudi-modernisme-global-060",
@@ -109590,7 +109590,7 @@
       "transport_cost": 840
     },
     "logic_feedback": "Barcelona Gaudí & Mediterranean lifestyle tour for global travelers: Sagrada Família, Park Güell, authentic paella, vibrant Eixample – capital of Catalan Modernisme.",
-    "created_at": "2026-04-01T17:37:48.140174"
+    "created_at": "2026-04-02T19:26:35.546225"
   },
   {
     "tour_id": "san-sebastian-basque-gourmet-global-059",
@@ -110100,7 +110100,7 @@
       "transport_cost": 900
     },
     "logic_feedback": "San Sebastián gourmet & beach paradise tour for global travelers: world's best pintxos, La Concha bay, Michelin-starred Basque cuisine – culinary capital of Spain.",
-    "created_at": "2026-04-01T17:37:48.140266"
+    "created_at": "2026-04-02T19:26:35.546322"
   },
   {
     "tour_id": "nyc-citybreak-001-2026",
@@ -110549,7 +110549,7 @@
       "transport_cost": 175
     },
     "logic_feedback": "Compact itinerary focusing on iconic sights with easy subway access. Timed to avoid peak crowds and include America250 vibe in Lower Manhattan.",
-    "created_at": "2026-04-01T17:37:48.140352"
+    "created_at": "2026-04-02T19:26:35.546411"
   },
   {
     "tour_id": "nyc-citybreak-002-2026",
@@ -111056,7 +111056,7 @@
       "transport_cost": 181
     },
     "logic_feedback": "Family-oriented with kid-friendly activities, spacious hotel suites, and balanced pacing to avoid fatigue. Includes iconic spots suitable for children.",
-    "created_at": "2026-04-01T17:37:48.140449"
+    "created_at": "2026-04-02T19:26:35.546505"
   },
   {
     "tour_id": "nyc-citybreak-003-2026",
@@ -111560,7 +111560,7 @@
       "transport_cost": 123
     },
     "logic_feedback": "High-energy for solo traveler, focus on nightlife and food scene, budget-conscious with subway use and central hotel.",
-    "created_at": "2026-04-01T17:37:48.140540"
+    "created_at": "2026-04-02T19:26:35.546603"
   },
   {
     "tour_id": "miami-artbreak-2026-uuid-1",
@@ -111904,7 +111904,7 @@
       "transport_cost": 87
     },
     "logic_feedback": "Compact art-focused itinerary optimized for short city break with easy public transport and iconic Miami Beach stays.",
-    "created_at": "2026-04-01T17:37:48.140602"
+    "created_at": "2026-04-02T19:26:35.546669"
   },
   {
     "tour_id": "miami-beachbreak-2026-uuid-2",
@@ -112430,7 +112430,7 @@
       "transport_cost": 200
     },
     "logic_feedback": "Beach-first Miami break with Little Havana culture, Wynwood art, and easy beach days. Balanced pacing with minimal long transfers.",
-    "created_at": "2026-04-01T17:37:48.140698"
+    "created_at": "2026-04-02T19:26:35.546773"
   },
   {
     "tour_id": "miami-worldcupbreak-2026-uuid-3",
@@ -112684,7 +112684,7 @@
       "transport_cost": 190
     },
     "logic_feedback": "Short city break focused on World Cup venue preview, outlet shopping, and a quick South Beach stop.",
-    "created_at": "2026-04-01T17:37:48.140741"
+    "created_at": "2026-04-02T19:26:35.546848"
   },
   {
     "tour_id": "la-citybreak-001-2026",
@@ -113087,7 +113087,7 @@
       "transport_cost": 333
     },
     "logic_feedback": "Compact itinerary focusing on iconic Hollywood, beaches, and luxury shopping. Efficient use of bus and short flights for a quick city break.",
-    "created_at": "2026-04-01T17:37:48.140816"
+    "created_at": "2026-04-02T19:26:35.546942"
   },
   {
     "tour_id": "la-citybreak-002-2026",
@@ -113642,7 +113642,7 @@
       "transport_cost": 680
     },
     "logic_feedback": "Family-oriented with major theme parks, art, and relaxation. International departure for diverse appeal.",
-    "created_at": "2026-04-01T17:37:48.140921"
+    "created_at": "2026-04-02T19:26:35.547085"
   },
   {
     "tour_id": "la-citybreak-003-2026",
@@ -114019,7 +114019,7 @@
       "transport_cost": 420
     },
     "logic_feedback": "Premium experience with art, luxury shopping, and coastal relaxation. Suited for couples seeking glamour ahead of 2028 Olympics prep.",
-    "created_at": "2026-04-01T17:37:48.140992"
+    "created_at": "2026-04-02T19:26:35.547218"
   },
   {
     "tour_id": "nyc-worldcup-final-012",
@@ -114463,7 +114463,7 @@
       "transport_cost": 83
     },
     "logic_feedback": "Centered on attending the World Cup Final with NYC fan zones and recovery activities for an unforgettable sports pilgrimage.",
-    "created_at": "2026-04-01T17:37:48.141069"
+    "created_at": "2026-04-02T19:26:35.547377"
   },
   {
     "tour_id": "nyc-america250-history-013",
@@ -114806,7 +114806,7 @@
       "transport_cost": 89
     },
     "logic_feedback": "Historical focus on America250 with tall ships, Federal Hall, and Liberty Island for meaningful 250th anniversary experience.",
-    "created_at": "2026-04-01T17:37:48.141145"
+    "created_at": "2026-04-02T19:26:35.547445"
   },
   {
     "tour_id": "nyc-budget-america250-014",
@@ -115049,7 +115049,7 @@
       "transport_cost": 39
     },
     "logic_feedback": "Ultra-budget design using free/cheap America250 events and public transport for accessible celebration.",
-    "created_at": "2026-04-01T17:37:48.141187"
+    "created_at": "2026-04-02T19:26:35.547492"
   },
   {
     "tour_id": "miami-worldcup-fan-015",
@@ -115494,7 +115494,7 @@
       "transport_cost": 282
     },
     "logic_feedback": "World Cup fan-focused itinerary with match day at Hard Rock Stadium, South Beach celebrations, and Wynwood recovery for ultimate Miami 2026 experience.",
-    "created_at": "2026-04-01T17:37:48.141308"
+    "created_at": "2026-04-02T19:26:35.547582"
   },
   {
     "tour_id": "miami-art-basel-ultra-016",
@@ -115860,7 +115860,7 @@
       "transport_cost": 1650
     },
     "logic_feedback": "Ultra-luxury Art Basel experience with VIP access, private tours, and high-end dining for elite collectors.",
-    "created_at": "2026-04-01T17:37:48.141448"
+    "created_at": "2026-04-02T19:26:35.547661"
   },
   {
     "tour_id": "miami-budget-artweek-017",
@@ -116181,7 +116181,7 @@
       "transport_cost": 35
     },
     "logic_feedback": "Budget-friendly Art Week design using free Wynwood streets, South Beach walks, and public transport for maximum art exposure at low cost.",
-    "created_at": "2026-04-01T17:37:48.141509"
+    "created_at": "2026-04-02T19:26:35.547732"
   },
   {
     "tour_id": "la-olympic-prep-018",
@@ -116647,7 +116647,7 @@
       "transport_cost": 255
     },
     "logic_feedback": "Pre-Olympic & World Cup prep itinerary featuring key future venues (SoFi, Coliseum) combined with classic LA Hollywood & beach experience.",
-    "created_at": "2026-04-01T17:37:48.141601"
+    "created_at": "2026-04-02T19:26:35.547829"
   },
   {
     "tour_id": "la-budget-hollywood-019",
@@ -116968,7 +116968,7 @@
       "transport_cost": 105
     },
     "logic_feedback": "Budget LA classic itinerary with free Hollywood views, Griffith Observatory, and Santa Monica Pier to maximize value.",
-    "created_at": "2026-04-01T17:37:48.141657"
+    "created_at": "2026-04-02T19:26:35.547905"
   },
   {
     "tour_id": "la-ultra-beach-lux-020",
@@ -117356,7 +117356,7 @@
       "transport_cost": 1650
     },
     "logic_feedback": "Ultra-luxury coastal & entertainment escape with Malibu beaches, Beverly Hills shopping, and Getty cultural highlight.",
-    "created_at": "2026-04-01T17:37:48.141725"
+    "created_at": "2026-04-02T19:26:35.548004"
   },
   {
     "tour_id": "orlando-epic-universe-family-021",
@@ -117846,7 +117846,7 @@
       "transport_cost": 160
     },
     "logic_feedback": "Family-oriented Epic Universe grand opening itinerary with full-day park exploration, character dining, and balanced pacing for kids.",
-    "created_at": "2026-04-01T17:37:48.141815"
+    "created_at": "2026-04-02T19:26:35.548262"
   },
   {
     "tour_id": "orlando-epic-budget-022",
@@ -118189,7 +118189,7 @@
       "transport_cost": 160
     },
     "logic_feedback": "Budget Epic Universe opening trip with maximum park time using affordable transport and dining options.",
-    "created_at": "2026-04-01T17:37:48.141878"
+    "created_at": "2026-04-02T19:26:35.548396"
   },
   {
     "tour_id": "orlando-epic-luxury-023",
@@ -118556,7 +118556,7 @@
       "transport_cost": 1750
     },
     "logic_feedback": "Ultra-luxury Epic Universe VIP opening with helicopter transfers, private guides, and on-site luxury hotel for elite family experience.",
-    "created_at": "2026-04-01T17:37:48.141947"
+    "created_at": "2026-04-02T19:26:35.548537"
   },
   {
     "tour_id": "vegas-msg-sphere-f1-family-024",
@@ -119040,7 +119040,7 @@
       "transport_cost": 500
     },
     "logic_feedback": "Family-oriented Las Vegas itinerary combining MSG Sphere high-tech shows with F1 Grand Prix excitement, balanced with free attractions and family dining.",
-    "created_at": "2026-04-01T17:37:48.142072"
+    "created_at": "2026-04-02T19:26:35.548730"
   },
   {
     "tour_id": "vegas-f1-budget-025",
@@ -119377,7 +119377,7 @@
       "transport_cost": 80
     },
     "logic_feedback": "Budget Las Vegas trip centered on attending F1 Grand Prix with affordable viewing options and MSG Sphere daytime show, using public transport.",
-    "created_at": "2026-04-01T17:37:48.142150"
+    "created_at": "2026-04-02T19:26:35.548845"
   },
   {
     "tour_id": "vegas-ultra-f1-sphere-026",
@@ -119721,7 +119721,7 @@
       "transport_cost": 1700
     },
     "logic_feedback": "Ultra-luxury Las Vegas weekend with F1 Paddock Club, MSG Sphere VIP suite, and high-end Strip experience for elite travelers.",
-    "created_at": "2026-04-01T17:37:48.142214"
+    "created_at": "2026-04-02T19:26:35.548933"
   },
   {
     "tour_id": "vegas-f1-family-tech-027",
@@ -120189,7 +120189,7 @@
       "transport_cost": 260
     },
     "logic_feedback": "Family-friendly high-tech Las Vegas trip with MSG Sphere immersive shows, F1 Grand Prix family viewing, and kid-oriented attractions like Adventuredome & High Roller.",
-    "created_at": "2026-04-01T17:37:48.142337"
+    "created_at": "2026-04-02T19:26:35.549036"
   },
   {
     "tour_id": "sfo-family-tech-worldcup-028",
@@ -120635,7 +120635,7 @@
       "transport_cost": 351
     },
     "logic_feedback": "Family-friendly San Francisco trip combining Silicon Valley tech museums (kid-interactive) with Levi's Stadium World Cup experience and classic SF icons.",
-    "created_at": "2026-04-01T17:37:48.142419"
+    "created_at": "2026-04-02T19:26:35.549419"
   },
   {
     "tour_id": "sfo-budget-worldcup-029",
@@ -120956,7 +120956,7 @@
       "transport_cost": 105
     },
     "logic_feedback": "Budget-friendly San Francisco trip focused on attending World Cup match at Levi's Stadium with affordable transit, free viewpoints, and basic tech/family stops.",
-    "created_at": "2026-04-01T17:37:48.142477"
+    "created_at": "2026-04-02T19:26:35.549484"
   },
   {
     "tour_id": "sfo-ultra-tech-family-030",
@@ -121301,7 +121301,7 @@
       "transport_cost": 2700
     },
     "logic_feedback": "Ultra-luxury San Francisco family trip with exclusive Silicon Valley access and premium World Cup experience at Levi's Stadium.",
-    "created_at": "2026-04-01T17:37:48.142697"
+    "created_at": "2026-04-02T19:26:35.549551"
   },
   {
     "tour_id": "sfo-family-worldcup-tech-031",
@@ -121747,7 +121747,7 @@
       "transport_cost": 410
     },
     "logic_feedback": "Balanced family trip combining World Cup match excitement at Levi's Stadium with San Francisco icons and kid-friendly tech exploration.",
-    "created_at": "2026-04-01T17:37:48.142777"
+    "created_at": "2026-04-02T19:26:35.549636"
   },
   {
     "tour_id": "dc-america250-family-032",
@@ -122241,7 +122241,7 @@
       "transport_cost": 112
     },
     "logic_feedback": "Family-oriented America250 itinerary in Washington D.C. with key monuments, Smithsonian museums, Capitol & White House, plus Arlington tribute – perfect for learning U.S. history during the 250th anniversary.",
-    "created_at": "2026-04-01T17:37:48.142874"
+    "created_at": "2026-04-02T19:26:35.549746"
   },
   {
     "tour_id": "dc-america250-budget-033",
@@ -122594,7 +122594,7 @@
       "transport_cost": 92
     },
     "logic_feedback": "Ultra-budget America250 Washington D.C. itinerary maximizing free monuments, Smithsonian museums, and public transit for affordable 250th anniversary experience.",
-    "created_at": "2026-04-01T17:37:48.142938"
+    "created_at": "2026-04-02T19:26:35.549819"
   },
   {
     "tour_id": "dc-america250-ultra-034",
@@ -122916,7 +122916,7 @@
       "transport_cost": 2750
     },
     "logic_feedback": "Ultra-luxury America250 Washington D.C. experience with private jet, chauffeured transfers, exclusive monument & archives access, and Michelin dining.",
-    "created_at": "2026-04-01T17:37:48.142996"
+    "created_at": "2026-04-02T19:26:35.549894"
   },
   {
     "tour_id": "philly-independence-worldcup-family-035",
@@ -123378,7 +123378,7 @@
       "transport_cost": 87
     },
     "logic_feedback": "Family-oriented Philadelphia itinerary combining the birthplace of American independence (Independence Hall, Liberty Bell) with World Cup excitement at Lincoln Financial Field – perfect for America250 celebrations.",
-    "created_at": "2026-04-01T17:37:48.143077"
+    "created_at": "2026-04-02T19:26:35.549980"
   },
   {
     "tour_id": "philly-a250-budget-036",
@@ -123715,7 +123715,7 @@
       "transport_cost": 58
     },
     "logic_feedback": "Ultra-budget Philadelphia itinerary focused on free America250 historical sites (Independence Hall, Liberty Bell) and World Cup fan experience at Lincoln Financial Field using public transit.",
-    "created_at": "2026-04-01T17:37:48.143152"
+    "created_at": "2026-04-02T19:26:35.550046"
   },
   {
     "tour_id": "philly-a250-luxury-037",
@@ -124037,7 +124037,7 @@
       "transport_cost": 1700
     },
     "logic_feedback": "Ultra-luxury Philadelphia America250 experience with private transfers, exclusive historical tours, and premium World Cup access.",
-    "created_at": "2026-04-01T17:37:48.143213"
+    "created_at": "2026-04-02T19:26:35.550142"
   },
   {
     "tour_id": "philly-a250-history-solo-038",
@@ -124396,7 +124396,7 @@
       "transport_cost": 59
     },
     "logic_feedback": "Mid-range historical-focused Philadelphia itinerary with deep America250 immersion and World Cup match attendance.",
-    "created_at": "2026-04-01T17:37:48.143281"
+    "created_at": "2026-04-02T19:26:35.550215"
   },
   {
     "tour_id": "boston-tallships-revolution-family-039",
@@ -124858,7 +124858,7 @@
       "transport_cost": 209
     },
     "logic_feedback": "Family-focused Boston itinerary combining Revolutionary War history (Freedom Trail, Paul Revere sites) with the spectacular Tall Ships 2026 harbor festival – ideal for America250 celebrations.",
-    "created_at": "2026-04-01T17:37:48.143366"
+    "created_at": "2026-04-02T19:26:35.550307"
   },
   {
     "tour_id": "boston-a250-budget-040",
@@ -125179,7 +125179,7 @@
       "transport_cost": 82.4
     },
     "logic_feedback": "Ultra-budget Boston itinerary maximizing free Revolutionary sites on the Freedom Trail and free/public viewing of Tall Ships 2026 in Boston Harbor.",
-    "created_at": "2026-04-01T17:37:48.143425"
+    "created_at": "2026-04-02T19:26:35.550385"
   },
   {
     "tour_id": "boston-a250-ultra-041",
@@ -125501,7 +125501,7 @@
       "transport_cost": 1950
     },
     "logic_feedback": "Ultra-luxury Boston America250 experience with private jet, chauffeured transfers, exclusive historical access, and VIP Tall Ships viewing.",
-    "created_at": "2026-04-01T17:37:48.143486"
+    "created_at": "2026-04-02T19:26:35.550482"
   },
   {
     "tour_id": "boston-a250-solo-history-042",
@@ -125838,7 +125838,7 @@
       "transport_cost": 95.4
     },
     "logic_feedback": "Mid-range historical Boston itinerary with deep focus on Revolutionary War sites and Tall Ships 2026 harbor experience.",
-    "created_at": "2026-04-01T17:37:48.143547"
+    "created_at": "2026-04-02T19:26:35.550589"
   },
   {
     "tour_id": "chicago-architecture-worldcup-family-043",
@@ -126300,7 +126300,7 @@
       "transport_cost": 120
     },
     "logic_feedback": "Family-friendly Chicago itinerary highlighting iconic architecture (boat tour, Skydeck, The Bean) combined with World Cup excitement at Soldier Field – balanced pacing for kids.",
-    "created_at": "2026-04-01T17:37:48.143634"
+    "created_at": "2026-04-02T19:26:35.550684"
   },
   {
     "tour_id": "chicago-worldcup-budget-044",
@@ -126621,7 +126621,7 @@
       "transport_cost": 27.5
     },
     "logic_feedback": "Ultra-budget Chicago itinerary focused on attending World Cup at Soldier Field with free iconic architecture views (The Bean, Michigan Avenue) using public transit.",
-    "created_at": "2026-04-01T17:37:48.143696"
+    "created_at": "2026-04-02T19:26:35.550744"
   },
   {
     "tour_id": "chicago-architecture-ultra-045",
@@ -126943,7 +126943,7 @@
       "transport_cost": 2250
     },
     "logic_feedback": "Ultra-luxury Chicago itinerary with private helicopter/river tours of iconic architecture and VIP World Cup experience at Soldier Field.",
-    "created_at": "2026-04-01T17:37:48.143752"
+    "created_at": "2026-04-02T19:26:35.550807"
   },
   {
     "tour_id": "chicago-worldcup-history-046",
@@ -127264,7 +127264,7 @@
       "transport_cost": 110
     },
     "logic_feedback": "Mid-range Chicago itinerary with focus on architectural history (Chicago Architecture Center, Willis Tower) and World Cup attendance at Soldier Field.",
-    "created_at": "2026-04-01T17:37:48.143814"
+    "created_at": "2026-04-02T19:26:35.550876"
   },
   {
     "tour_id": "houston-nasa-worldcup-family-047",
@@ -127710,7 +127710,7 @@
       "transport_cost": 285
     },
     "logic_feedback": "Family-oriented Houston itinerary combining NASA Johnson Space Center (space exploration) with World Cup excitement at NRG Stadium, plus diverse cultural food and museum highlights.",
-    "created_at": "2026-04-01T17:37:48.143896"
+    "created_at": "2026-04-02T19:26:35.550959"
   },
   {
     "tour_id": "houston-worldcup-budget-048",
@@ -128053,7 +128053,7 @@
       "transport_cost": 233
     },
     "logic_feedback": "Ultra-budget Houston itinerary focused on NASA Space Center Houston and World Cup fan experience at NRG Stadium using public transit and affordable dining.",
-    "created_at": "2026-04-01T17:37:48.143960"
+    "created_at": "2026-04-02T19:26:35.551027"
   },
   {
     "tour_id": "houston-nasa-worldcup-ultra-049",
@@ -128375,7 +128375,7 @@
       "transport_cost": 2500
     },
     "logic_feedback": "Ultra-luxury Houston itinerary with private jet, chauffeured transfers, VIP NASA access, and premium World Cup experience at NRG Stadium.",
-    "created_at": "2026-04-01T17:37:48.144021"
+    "created_at": "2026-04-02T19:26:35.551086"
   },
   {
     "tour_id": "atlanta-cocacola-cnn-worldcup-family-050",
@@ -128821,7 +128821,7 @@
       "transport_cost": 124.5
     },
     "logic_feedback": "Family-friendly Atlanta itinerary combining iconic Coca-Cola & CNN experiences with World Cup excitement at Mercedes-Benz Stadium, plus diverse Southern food and aquarium highlight.",
-    "created_at": "2026-04-01T17:37:48.144116"
+    "created_at": "2026-04-02T19:26:35.551175"
   },
   {
     "tour_id": "atlanta-worldcup-budget-051",
@@ -129142,7 +129142,7 @@
       "transport_cost": 35.5
     },
     "logic_feedback": "Ultra-budget Atlanta itinerary focused on attending World Cup at Mercedes-Benz Stadium with affordable Coca-Cola experience and free downtown exploration using MARTA.",
-    "created_at": "2026-04-01T17:37:48.144183"
+    "created_at": "2026-04-02T19:26:35.551236"
   },
   {
     "tour_id": "atlanta-cocacola-cnn-worldcup-ultra-052",
@@ -129464,7 +129464,7 @@
       "transport_cost": 2500
     },
     "logic_feedback": "Ultra-luxury Atlanta itinerary with private jet, chauffeured transfers, VIP Coca-Cola & CNN experiences, and premium World Cup access at Mercedes-Benz Stadium.",
-    "created_at": "2026-04-01T17:37:48.144248"
+    "created_at": "2026-04-02T19:26:35.551297"
   },
   {
     "tour_id": "seattle-coffee-tech-worldcup-family-053",
@@ -129926,7 +129926,7 @@
       "transport_cost": 222
     },
     "logic_feedback": "Family-oriented Seattle itinerary blending iconic coffee culture (Pike Place, local roasters), tech landmarks (Amazon Spheres), and World Cup excitement at Lumen Field – balanced with kid-friendly activities.",
-    "created_at": "2026-04-01T17:37:48.144337"
+    "created_at": "2026-04-02T19:26:35.551393"
   },
   {
     "tour_id": "seattle-worldcup-budget-054",
@@ -130247,7 +130247,7 @@
       "transport_cost": 27
     },
     "logic_feedback": "Ultra-budget Seattle itinerary focused on coffee culture at Pike Place Market and World Cup fan experience at Lumen Field using public transit.",
-    "created_at": "2026-04-01T17:37:48.144398"
+    "created_at": "2026-04-02T19:26:35.551457"
   },
   {
     "tour_id": "seattle-coffee-tech-worldcup-ultra-055",
@@ -130569,7 +130569,7 @@
       "transport_cost": 2200
     },
     "logic_feedback": "Ultra-luxury Seattle itinerary with private jet, chauffeured transfers, exclusive coffee roastery & Amazon Spheres VIP access, and premium World Cup experience at Lumen Field.",
-    "created_at": "2026-04-01T17:37:48.144459"
+    "created_at": "2026-04-02T19:26:35.551525"
   },
   {
     "tour_id": "seattle-coffee-tech-worldcup-mid-056",
@@ -130890,7 +130890,7 @@
       "transport_cost": 131
     },
     "logic_feedback": "Mid-range Seattle itinerary with strong focus on coffee culture (Pike Place + indie roasters) and tech landmarks, plus World Cup attendance at Lumen Field.",
-    "created_at": "2026-04-01T17:37:48.144519"
+    "created_at": "2026-04-02T19:26:35.551658"
   },
   {
     "tour_id": "neworleans-jazz-mardigras-family-057",
@@ -131214,7 +131214,7 @@
       "transport_cost": 220
     },
     "logic_feedback": "Family-friendly New Orleans itinerary combining the world-famous New Orleans Jazz & Heritage Festival with classic French Quarter heritage and Creole-French-American culture – perfect for experiencing Mardi Gras spirit even outside peak season.",
-    "created_at": "2026-04-01T17:37:48.144579"
+    "created_at": "2026-04-02T19:26:35.551783"
   },
   {
     "tour_id": "neworleans-jazz-budget-058",
@@ -131535,7 +131535,7 @@
       "transport_cost": 140
     },
     "logic_feedback": "Ultra-budget New Orleans itinerary maximizing the New Orleans Jazz & Heritage Festival experience with free French Quarter heritage walks and classic beignets at Café du Monde.",
-    "created_at": "2026-04-01T17:37:48.144694"
+    "created_at": "2026-04-02T19:26:35.551918"
   },
   {
     "tour_id": "neworleans-jazz-mardigras-ultra-059",
@@ -131857,7 +131857,7 @@
       "transport_cost": 2500
     },
     "logic_feedback": "Ultra-luxury New Orleans itinerary with private jet, chauffeured transfers, VIP Jazz Fest access, exclusive Mardi Gras-style parade, and private French Quarter heritage tour.",
-    "created_at": "2026-04-01T17:37:48.144757"
+    "created_at": "2026-04-02T19:26:35.552080"
   },
   {
     "tour_id": "nashville-country-music-family-060",
@@ -132303,7 +132303,7 @@
       "transport_cost": 234
     },
     "logic_feedback": "Family-oriented Nashville itinerary focusing on country music heritage: Broadway honky-tonks, Country Music Hall of Fame, Ryman Auditorium, and Grand Ole Opry area – perfect introduction to Music City.",
-    "created_at": "2026-04-01T17:37:48.144850"
+    "created_at": "2026-04-02T19:26:35.552281"
   },
   {
     "tour_id": "nashville-country-budget-061",
@@ -132624,7 +132624,7 @@
       "transport_cost": 84
     },
     "logic_feedback": "Ultra-budget Nashville itinerary maximizing free Lower Broadway live music, affordable Country Music Hall of Fame, and Ryman tour – pure country music immersion.",
-    "created_at": "2026-04-01T17:37:48.144909"
+    "created_at": "2026-04-02T19:26:35.552423"
   },
   {
     "tour_id": "nashville-country-ultra-062",
@@ -132946,7 +132946,7 @@
       "transport_cost": 2500
     },
     "logic_feedback": "Ultra-luxury Nashville itinerary with private jet, chauffeured transfers, VIP Country Music Hall of Fame & Ryman access, and exclusive honky-tonk experience.",
-    "created_at": "2026-04-01T17:37:48.144972"
+    "created_at": "2026-04-02T19:26:35.552513"
   },
   {
     "tour_id": "miami-beach-art-deco-worldcup-family-063",
@@ -133408,7 +133408,7 @@
       "transport_cost": 330
     },
     "logic_feedback": "Family city break Miami kết hợp Art Deco South Beach, Wynwood street art, và trận World Cup tại Hard Rock Stadium – năng động, nắng vàng, biển xanh.",
-    "created_at": "2026-04-01T17:37:48.145062"
+    "created_at": "2026-04-02T19:26:35.552625"
   },
   {
     "tour_id": "lasvegas-strip-entertainment-064",
@@ -133745,7 +133745,7 @@
       "transport_cost": 77
     },
     "logic_feedback": "Budget Las Vegas city break tập trung vào ánh sáng, nhạc nước, vòng quay High Roller và trải nghiệm Fremont Street – không cần cờ bạc, vẫn rất vui.",
-    "created_at": "2026-04-01T17:37:48.145127"
+    "created_at": "2026-04-02T19:26:35.552699"
   },
   {
     "tour_id": "boston-freedom-trail-citybreak-065",
@@ -134066,7 +134066,7 @@
       "transport_cost": 137.4
     },
     "logic_feedback": "City break Boston ngắn gọn, đi bộ Freedom Trail, ngắm cảng Boston, thăm Fenway Park – đậm chất lịch sử & thể thao Mỹ.",
-    "created_at": "2026-04-01T17:37:48.145187"
+    "created_at": "2026-04-02T19:26:35.552757"
   },
   {
     "tour_id": "denver-rocky-mountain-citybreak-067",
@@ -134390,7 +134390,7 @@
       "transport_cost": 209
     },
     "logic_feedback": "City break Denver kết hợp downtown lịch sử, khu nghệ thuật RiNo, bia thủ công và Red Rocks biểu tượng – không khí núi non thoáng đãng ngay giữa thành phố.",
-    "created_at": "2026-04-01T17:37:48.145247"
+    "created_at": "2026-04-02T19:26:35.552815"
   },
   {
     "tour_id": "austin-live-music-citybreak-068",
@@ -134711,7 +134711,7 @@
       "transport_cost": 150
     },
     "logic_feedback": "City break Austin ngắn gọn, tập trung vào nhạc sống, BBQ huyền thoại, hồ bơi tự nhiên Barton Springs và Capitol bang Texas – đậm chất “Keep Austin Weird”.",
-    "created_at": "2026-04-01T17:37:48.145306"
+    "created_at": "2026-04-02T19:26:35.552872"
   },
   {
     "tour_id": "sanfrancisco-golden-gate-citybreak-069",
@@ -135035,7 +135035,7 @@
       "transport_cost": 295
     },
     "logic_feedback": "City break San Francisco ngắn gọn, đi bộ ngắm cầu Golden Gate, thăm nhà tù Alcatraz, đi cáp treo và thưởng thức chowder – đậm chất West Coast.",
-    "created_at": "2026-04-01T17:37:48.145369"
+    "created_at": "2026-04-02T19:26:35.552936"
   },
   {
     "tour_id": "portland-food-cart-citybreak-070",
@@ -135356,7 +135356,7 @@
       "transport_cost": 118.6
     },
     "logic_feedback": "City break Portland ngắn gọn, tập trung vào food cart đa dạng, vườn hoa, sách Powell's và không khí xanh sạch – rất hợp người yêu nghệ thuật & ẩm thực.",
-    "created_at": "2026-04-01T17:37:48.145441"
+    "created_at": "2026-04-02T19:26:35.553003"
   },
   {
     "tour_id": "philadelphia-independence-worldcup-budget-067",
@@ -135677,7 +135677,7 @@
       "transport_cost": 38
     },
     "logic_feedback": "City break ngân sách thấp tại Philadelphia, tập trung vào các địa điểm lịch sử miễn phí (Independence Hall, Liberty Bell) và khu fan World Cup tại Lincoln Financial Field.",
-    "created_at": "2026-04-01T17:37:48.145501"
+    "created_at": "2026-04-02T19:26:35.553069"
   },
   {
     "tour_id": "detroit-motown-music-citybreak-071",
@@ -135998,7 +135998,7 @@
       "transport_cost": 140
     },
     "logic_feedback": "City break Detroit ngân sách thấp, tập trung vào di sản Motown, kiến trúc Renaissance Center, và không khí hồi sinh của thành phố.",
-    "created_at": "2026-04-01T17:37:48.145562"
+    "created_at": "2026-04-02T19:26:35.553330"
   },
   {
     "tour_id": "minneapolis-lakes-music-citybreak-072",
@@ -136319,7 +136319,7 @@
       "transport_cost": 129
     },
     "logic_feedback": "City break Minneapolis tập trung vào hồ nước Chain of Lakes, văn hóa cà phê, nhạc sống tại First Avenue (Prince) và Mall of America – thành phố xanh và hiện đại.",
-    "created_at": "2026-04-01T17:37:48.145627"
+    "created_at": "2026-04-02T19:26:35.553394"
   },
   {
     "tour_id": "philadelphia-independence-worldcup-midrange-072",
@@ -136640,7 +136640,7 @@
       "transport_cost": 106
     },
     "logic_feedback": "City break ngắn tập trung vào di sản cách mạng Mỹ (Independence Hall, Liberty Bell) và trận World Cup tại Lincoln Financial Field – giá hợp lý, dễ di chuyển bằng SEPTA.",
-    "created_at": "2026-04-01T17:37:48.145863"
+    "created_at": "2026-04-02T19:26:35.553452"
   },
   {
     "tour_id": "kansas-city-bbq-worldcup-budget-073",
@@ -136961,7 +136961,7 @@
       "transport_cost": 155
     },
     "logic_feedback": "City break ngân sách thấp tại Kansas City – BBQ huyền thoại + fan zone World Cup tại Arrowhead Stadium (sân nổi tiếng nhất NFL).",
-    "created_at": "2026-04-01T17:37:48.145925"
+    "created_at": "2026-04-02T19:26:35.553515"
   },
   {
     "tour_id": "saltlakecity-mountains-worldcup-073",
@@ -137285,7 +137285,7 @@
       "transport_cost": 295
     },
     "logic_feedback": "City break Salt Lake City – kết hợp cảnh quan núi non, hồ nước mặn, kiến trúc tôn giáo và trận World Cup tại America First Field.",
-    "created_at": "2026-04-01T17:37:48.145991"
+    "created_at": "2026-04-02T19:26:35.553577"
   },
   {
     "tour_id": "milwaukee-beer-brew-citybreak-074",
@@ -137606,7 +137606,7 @@
       "transport_cost": 175
     },
     "logic_feedback": "City break Milwaukee tập trung vào văn hóa bia thủ công (Lakefront Brewery), di sản Harley-Davidson và không khí bên hồ Michigan.",
-    "created_at": "2026-04-01T17:37:48.146056"
+    "created_at": "2026-04-02T19:26:35.553640"
   },
   {
     "tour_id": "kansas-city-bbqsports-citybreak-073",
@@ -137927,7 +137927,7 @@
       "transport_cost": 115
     },
     "logic_feedback": "City break Kansas City ngân sách thấp, tập trung vào BBQ huyền thoại và fan zone World Cup tại Arrowhead Stadium – thành phố thịt nướng & thể thao.",
-    "created_at": "2026-04-01T17:37:48.146118"
+    "created_at": "2026-04-02T19:26:35.553698"
   },
   {
     "tour_id": "milwaukee-beer-festival-citybreak-074",
@@ -138248,7 +138248,7 @@
       "transport_cost": 145
     },
     "logic_feedback": "City break Milwaukee tập trung vào bia thủ công (Lakefront Brewery), nhạc hội Summerfest grounds và hồ nước – thành phố bia và nghệ thuật.",
-    "created_at": "2026-04-01T17:37:48.146186"
+    "created_at": "2026-04-02T19:26:35.553752"
   },
   {
     "tour_id": "saltlakecity-mountains-worldcup-075",
@@ -138569,7 +138569,7 @@
       "transport_cost": 150
     },
     "logic_feedback": "City break Salt Lake City ngắn gọn, kết hợp Temple Square tôn giáo, công viên Olympic lịch sử và chuẩn bị World Cup tại Rice-Eccles Stadium – thành phố núi non và sạch sẽ.",
-    "created_at": "2026-04-01T17:37:48.146246"
+    "created_at": "2026-04-02T19:26:35.553821"
   },
   {
     "tour_id": "cleveland-rock-roll-worldcup-budget-075",
@@ -138890,7 +138890,7 @@
       "transport_cost": 125
     },
     "logic_feedback": "City break siêu tiết kiệm tại Cleveland – Rock & Roll Hall of Fame + fan zone World Cup tại FirstEnergy Stadium + West Side Market.",
-    "created_at": "2026-04-01T17:37:48.146310"
+    "created_at": "2026-04-02T19:26:35.553881"
   },
   {
     "tour_id": "cincinnati-riverfront-music-074",
@@ -139211,7 +139211,7 @@
       "transport_cost": 180
     },
     "logic_feedback": "City break Cincinnati – sông Ohio, chợ Findlay Market, Over-the-Rhine (khu phố Đức + nghệ thuật đường phố) và nhạc sống.",
-    "created_at": "2026-04-01T17:37:48.146366"
+    "created_at": "2026-04-02T19:26:35.553948"
   },
   {
     "tour_id": "newark-liberty-worldcup-family-075",
@@ -139535,7 +139535,7 @@
       "transport_cost": 265
     },
     "logic_feedback": "City break Newark – gần sân bay EWR, gần NYC, Ironbound ẩm thực Bồ Đào Nha, World Cup tại Red Bull Arena và Prudential Center nhạc hội.",
-    "created_at": "2026-04-01T17:37:48.146444"
+    "created_at": "2026-04-02T19:26:35.554017"
   },
   {
     "tour_id": "indianapolis-motor-racing-worldcup-budget-076",
@@ -139856,7 +139856,7 @@
       "transport_cost": 175
     },
     "logic_feedback": "City break siêu tiết kiệm tại Indianapolis – đua xe Indy 500, fan zone World Cup tại Lucas Oil Stadium và White River State Park.",
-    "created_at": "2026-04-01T17:37:48.146504"
+    "created_at": "2026-04-02T19:26:35.554075"
   },
   {
     "tour_id": "raleigh-bbq-tech-music-076",
@@ -140177,7 +140177,7 @@
       "transport_cost": 200
     },
     "logic_feedback": "City break Raleigh – BBQ NC, nhạc sống, công viên Umstead và không khí công nghệ Research Triangle.",
-    "created_at": "2026-04-01T17:37:48.146564"
+    "created_at": "2026-04-02T19:26:35.554137"
   },
   {
     "tour_id": "charlotte-nascar-summer-music-family-077",
@@ -140601,7 +140601,7 @@
       "transport_cost": 295
     },
     "logic_feedback": "Family-oriented Charlotte city break – NASCAR & Carowinds cho trẻ em, nhạc hội Charlotte SHOUT! (hoặc sự kiện hè), BBQ địa phương – vui vẻ, năng động.",
-    "created_at": "2026-04-01T17:37:48.146647"
+    "created_at": "2026-04-02T19:26:35.554223"
   },
   {
     "tour_id": "milwaukee-summerfest-beer-lowbudget-077",
@@ -140900,7 +140900,7 @@
       "transport_cost": 115
     },
     "logic_feedback": "City break siêu rẻ tại Milwaukee – tham gia Summerfest (lễ hội âm nhạc lớn nhất thế giới) + bia Lakefront + hồ Michigan.",
-    "created_at": "2026-04-01T17:37:48.146702"
+    "created_at": "2026-04-02T19:26:35.554277"
   },
   {
     "tour_id": "cincinnati-river-chili-music-family-078",
@@ -141346,7 +141346,7 @@
       "transport_cost": 270
     },
     "logic_feedback": "Family Cincinnati city break – chili huyền thoại, chợ Findlay, công viên sông Ohio, nhạc hội Cincinnati Music Festival (hoặc sự kiện hè), zoo nổi tiếng.",
-    "created_at": "2026-04-01T17:37:48.147081"
+    "created_at": "2026-04-02T19:26:35.554373"
   },
   {
     "tour_id": "charlotte-lowbudget-family-parks-079",
@@ -141670,7 +141670,7 @@
       "transport_cost": 140
     },
     "logic_feedback": "Tour siêu tiết kiệm cho gia đình tại Charlotte – công viên, bảo tàng khoa học tương tác, không cần vé đắt, ăn uống nhanh rẻ.",
-    "created_at": "2026-04-01T17:37:48.147147"
+    "created_at": "2026-04-02T19:26:35.554432"
   },
   {
     "tour_id": "milwaukee-summerfest-lowbudget-family-078",
@@ -141972,6 +141972,6 @@
       "transport_cost": 105
     },
     "logic_feedback": "Tour siêu rẻ cho gia đình tại Milwaukee – tận hưởng Summerfest (lễ hội âm nhạc lớn nhất thế giới) với vé ngày rẻ, công viên hồ, ăn uống tại lễ hội.",
-    "created_at": "2026-04-01T17:37:48.147206"
+    "created_at": "2026-04-02T19:26:35.554484"
   }
 ]
